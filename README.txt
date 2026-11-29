@@ -68,6 +68,7 @@ that browser on that device only. Nothing is sent anywhere.
 FILES
 -----
   index.html               the village page
+  og-image.png             preview picture for shared links
   css/site.css             village + shared shop styles
   css/shops/*.css          one stylesheet per shop
   js/village.js            scene, countdown, doors, walking elf, shared helpers, shop loader
@@ -92,14 +93,20 @@ Data files you can edit by hand (keep the same format):
   tools/                   Python build scripts for the data files; not needed on the web host
 
 
-BEFORE GOING LIVE
------------------
-  - Turn off the "Builder preview" footer (the date picker and reset button used for
-    testing). Until then anyone can jump ahead to any day. In index.html, wrap the whole
-    <footer> ... </footer> block in a comment:   <!--  <footer> ... </footer>  -->
-    The script notices the footer is gone and skips the preview code, so nothing breaks.
-    To test again later, just remove the comment marks.
-  - Pick a host (any static host works: Netlify, GitHub Pages, Cloudflare Pages, etc.).
+GOING LIVE / THE LIVE SITE
+--------------------------
+  Live at: https://ecm4runner.github.io/advent/   (GitHub repo: ecm4runner/advent, Pages from main / root)
+  To update: in the repo, Add file > Upload files, drop in the changed files (same names, same
+  folders), Commit. The site updates in a minute or two.
+
+  - Builder preview footer: removes itself automatically on github.io, so the same index.html
+    works for testing on your computer and on the live site. (Commenting it out also works.)
+  - Visitor counter: GoatCounter (no cookies, no personal data). Dashboard at
+    https://ecm4runner.goatcounter.com . Only counts visits on the live site, not testing.
+    The "visits to the village" line under the village needs this GoatCounter setting ON:
+    Settings > "Allow adding visitor counts on your website".
+  - Link previews: og-image.png is the picture shown when the link is shared in texts,
+    Facebook, etc. (the og: tags in index.html point to it).
 
 STILL TO DO
 -----------

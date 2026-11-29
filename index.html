@@ -7,7 +7,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+<meta name="description" content="A free Christmas advent calendar for the whole family: a North Pole village where a new building opens every day from December 1st, with games, puzzles, coloring pages, recipes and a letter from Santa. No ads, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="North Pole Advent Village">
+<meta property="og:description" content="A new building opens every day from December 1st to Christmas: games, puzzles, coloring pages, recipes and a letter from Santa. Free, no ads, no sign-up.">
+<meta property="og:url" content="https://ecm4runner.github.io/advent/">
+<meta property="og:image" content="https://ecm4runner.github.io/advent/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/site.css">
+<!-- Visitor counting (GoatCounter: no cookies, no personal data). Only runs on the live site, not while testing. -->
+<script>if(/(^|\.)github\.io$/.test(location.hostname)){var gc=document.createElement('script');gc.async=true;gc.src='https://gc.zgo.at/count.js';gc.setAttribute('data-goatcounter','https://ecm4runner.goatcounter.com/count');document.head.appendChild(gc)}</script>
 
 </head>
 <body>
@@ -31,19 +42,21 @@
 <p class="hint" id="hint"></p>
 <button type="button" class="findtoday" id="findToday" hidden>★ Find today's door</button>
 <svg id="scene" role="group" aria-label="North Pole village. Each building is an advent calendar door."></svg>
-<!--
+<p class="visits" id="visits" hidden></p>
 <footer>
   <label for="prev">Builder preview:</label>
   <select id="prev"></select>
   <button id="reset" type="button">Reset opened doors</button>
   <small>Preview is only for testing while we build. It pretends it's a different date so you can see how the village changes.</small>
 </footer>
--->
 <div class="modal" id="modal" aria-hidden="true"><div class="card" role="dialog" aria-modal="true" aria-labelledby="mt" id="card"></div></div>
 <div id="tip" role="tooltip"></div>
 <canvas id="snow" aria-hidden="true"></canvas>
 <script src="js/elf.js"></script>
 <script src="js/snowman-art.js"></script>
 <script src="js/village.js"></script>
+<script>/* visitor counter line under the village (needs "Allow adding visitor counts" turned on in GoatCounter settings) */
+(function(){if(!/(^|\.)github\.io$/.test(location.hostname))return;
+fetch('https://ecm4runner.goatcounter.com/counter/TOTAL.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var n=j&&(j.count||j.count_unique);if(!n)return;var el=document.getElementById('visits');el.textContent='\uD83C\uDF84 '+n+' visits to the village so far';el.hidden=false}).catch(function(){})})();</script>
 </body>
 </html>
