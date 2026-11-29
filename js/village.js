@@ -383,6 +383,8 @@ async function printOrSave({title,filename,makePDF,html,css,msg}){
 const ls={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 window.NPAV={$,esc,now,dayOf,seasonYear,buildingArt,buildingName:i=>B[i][0],shops:{},shopShell,showShop,closeShop,toPNG,printOrSave,getDL,ls,openShop:n=>loadShop(n).then(m=>m.open())};
 /* Builder preview (testing only). Safe to remove: if the <footer> is gone, this whole block is skipped. */
+/* On the live site (github.io) the preview footer removes itself, so the same index.html works for testing and for the web. */
+if(/(^|\.)github\.io$/.test(location.hostname)){const f=document.querySelector('footer');if(f)f.remove()}
 const sel=$('prev');
 if(sel){const PY=seasonYear(new Date());
 const opts=[['','Real date (today)'],[`${PY}-11-30T10:00`,'Nov 30']];
