@@ -168,7 +168,7 @@ function building(i,x,y,s,state){
   const fresh=state==='today'&&!opened.has(i+1);let star='';
   if(false){let p='';
     star=`<g class="tstar"><g class="tbob"><polygon points="${p}" fill="#f5c451" stroke="#8a5a10" stroke-width="3" stroke-linejoin="round" filter="url(#wg)"/><circle cx="-8" cy="-8" r="4" fill="#fff" opacity=".8"/><rect x="-36" y="34" width="72" height="26" rx="13" fill="#d63a35" stroke="#fff" stroke-width="3"/><text x="0" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Today!</text></g></g>`}
-  return `<g class="bld ${state}${lit?' avail':''}${fresh?' fresh':''}" data-day="${i+1}" tabindex="0" role="button" aria-label="${esc(B[i][0])}${fresh?', new today':''}${lit?'':', opens December '+(i+1)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s})">${fx}<g class="in"><ellipse rx="${fw*.55}" ry="11" fill="rgba(40,70,110,.25)"/>${fn()}</g>${star}</g>`;
+  return `<g class="bld ${state}${lit?' avail':''}${fresh?' fresh':''}" data-day="${i+1}" tabindex="0" role="button" aria-label="${esc(B[i][0])}${fresh?', new today':''}${lit?'':', opens December '+(i+1)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s})">${fx}<g class="in"${state==='locked'?' filter="url(#dimF)"':''}><ellipse rx="${fw*.55}" ry="11" fill="rgba(40,70,110,.25)"/>${fn()}</g>${star}</g>`;
 }
 
 /* ---------- scenery ---------- */
@@ -228,6 +228,7 @@ function draw(){
 <linearGradient id="au" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3cf0a0" stop-opacity="0"/><stop offset=".3" stop-color="#3cf0a0"/><stop offset=".7" stop-color="#4fd6e8"/><stop offset="1" stop-color="#9a7bff" stop-opacity="0"/></linearGradient>
 <radialGradient id="halo"><stop offset="0" stop-color="#ffe08a" stop-opacity=".95"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></radialGradient>
 <radialGradient id="lampG"><stop offset="0" stop-color="#ffe08a" stop-opacity=".6"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></radialGradient>
+<filter id="dimF" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values=".3"/><feComponentTransfer><feFuncR type="linear" slope=".72"/><feFuncG type="linear" slope=".72"/><feFuncB type="linear" slope=".72"/></feComponentTransfer></filter>
 <radialGradient id="moonG"><stop offset=".55" stop-color="#fdf6d8" stop-opacity=".35"/><stop offset="1" stop-color="#fdf6d8" stop-opacity="0"/></radialGradient>
 <pattern id="poleS" width="16" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><rect width="16" height="22" fill="#fff"/><rect width="16" height="11" fill="#d63a35"/></pattern>
 <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
