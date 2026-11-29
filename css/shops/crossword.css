@@ -1,0 +1,51 @@
+.shop.xword{--shop:#2f5f9e;--paper:#eaf1f8}
+.xwrap{width:min(1100px,100%);margin:0 auto;padding:14px max(2vw,12px) 32px;display:flex;flex-direction:column;gap:14px}
+.xpick{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;scroll-snap-type:x proximity}
+.xchip{flex:none;scroll-snap-align:start;text-align:left;min-height:46px;padding:6px 14px;border-radius:12px;border:2px solid #c6d6ea;background:#fff;font:500 14px/1.2 Fredoka,sans-serif;color:#1d2d48;cursor:pointer}
+.xchip span{display:block;font-size:12px;font-weight:600;color:#2f5f9e}
+.xchip.on{background:#2f5f9e;border-color:#2f5f9e;color:#fff}.xchip.on span{color:#cfe0f5}
+.xchip .ok{color:#2f9e5a}.xchip.on .ok{color:#b8f0cc}
+.xmain{display:flex;gap:20px 32px;flex-wrap:wrap;align-items:flex-start;justify-content:center}
+.xleft{width:min(560px,100%);display:flex;flex-direction:column;gap:10px}
+.xleft h3{margin:0;font:700 34px/1.1 'Mountains of Christmas',cursive;color:#1d3f70;text-wrap:balance}
+.xclue{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #c6d6ea;border-radius:14px;padding:6px;position:sticky;top:86px;z-index:1}
+.xclue p{flex:1;margin:0;font-size:17px;line-height:1.3;min-height:2.6em;display:flex;align-items:center;flex-wrap:wrap;gap:0 8px}
+.xclue p b{color:#2f5f9e;white-space:nowrap}
+@media(max-width:600px){.xclue p{font-size:16px;display:block;align-self:center}.xclue p b{display:block;font-size:14px}.xleft h3{font-size:28px}}
+.xnav{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid #2f5f9e;background:#fff;color:#2f5f9e;font:700 24px/1 Fredoka,sans-serif;cursor:pointer}
+.xgrid{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:0;width:100%;max-width:calc(var(--c)*50px);margin:0 auto}
+.blk{aspect-ratio:1}
+.cell{position:relative;aspect-ratio:1;background:#fff;outline:2px solid #1d2d48;outline-offset:-1px;z-index:0}
+.cell .num{position:absolute;top:1px;left:3px;font-size:clamp(8px,1.6vw,11px);font-weight:600;color:#1d2d48;pointer-events:none;z-index:1}
+.cell input{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;text-align:center;text-transform:uppercase;font:600 clamp(15px,3.6vw,24px) Fredoka,sans-serif;color:#1d2d48;padding:6px 0 0;caret-color:transparent;outline:none;cursor:pointer;border-radius:0}
+.cell input::selection{background:transparent}
+.cell.hl{background:#dbe9fb}
+.cell.cur{background:#f5c451}
+.cell.bad input{color:#d63a35;text-decoration:line-through}
+.xgrid.solved .cell{background:#dff3e6}
+.xbtns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.xbtns .tb{min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid #c6d6ea;background:#fff;font:600 15px Fredoka,sans-serif;color:#1d2d48;cursor:pointer}
+.xbtns .tb.pr{background:#1f7a4c;border-color:#1f7a4c;color:#fff}
+.xleft .msg{margin:0;min-height:1.4em;text-align:center;font-weight:600;color:#1f6a43}
+.xleft .msg .win{font-size:19px}
+.xclues{width:min(420px,100%);display:grid;gap:14px}
+.xclues h4{margin:0 0 6px;font-size:19px;color:#1d3f70}
+.xclues ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.xclues button{display:flex;gap:8px;width:100%;text-align:left;align-items:baseline;min-height:40px;padding:6px 10px;border-radius:10px;border:0;background:transparent;font:15px/1.35 Fredoka,sans-serif;color:#1d2d48;cursor:pointer}
+.xclues button b{min-width:20px;color:#2f5f9e}.xclues button i{font-style:normal;color:#6a7c94;font-size:13px;white-space:nowrap}
+.xclues li.on button{background:#dbe9fb}
+.xchip:focus-visible,.xnav:focus-visible,.xbtns .tb:focus-visible,.xclues button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+@media(min-width:1000px){.xclues{grid-template-columns:1fr;max-height:calc(100vh - 220px);overflow:auto;position:sticky;top:96px}}
+.xtop{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.xseg{display:flex;background:#d4e1f1;border-radius:999px;padding:4px}
+.xseg button{min-height:42px;padding:6px 20px;border:0;border-radius:999px;background:none;font:600 15px Fredoka,sans-serif;color:#1d3f70;cursor:pointer}
+.xseg button.on{background:#2f5f9e;color:#fff}
+.xseg button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.xmode{margin:0;font-size:15px;color:#3a5070}
+.xbtns .tb:disabled{opacity:.45;cursor:default}
+.xbank{background:#fff;border:2px dashed #c6d6ea;border-radius:14px;padding:10px 14px}
+.xbank[hidden]{display:none}
+.xbank p{margin:0 0 6px;font-weight:600;color:#1d3f70}
+.xbank ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
+.xbank li{font-weight:600;letter-spacing:.06em;color:#1d2d48}
+.xbank li.done{text-decoration:line-through;color:#2f9e5a}

@@ -1,0 +1,482 @@
+[
+ {
+  "day": 16,
+  "title": "Stocking Stuffers",
+  "easy": [
+   {
+    "w": "STOCKING",
+    "c": "Hangs by the fireplace"
+   },
+   {
+    "w": "SNOWMAN",
+    "c": "Frosty friend"
+   },
+   {
+    "w": "CANDY CANE",
+    "c": "Striped treat"
+   },
+   {
+    "w": "PRESENT",
+    "c": "Waits under the tree"
+   },
+   {
+    "w": "SLEIGH",
+    "c": "Santa's ride"
+   }
+  ],
+  "hard": [
+   {
+    "w": "STOCKING STUFFER",
+    "c": "Small gift"
+   },
+   {
+    "w": "FIREPLACE MANTEL",
+    "c": "Shelf above the fire"
+   },
+   {
+    "w": "CANDLELIGHT",
+    "c": "Soft, flickering glow"
+   },
+   {
+    "w": "PEPPERMINT BARK",
+    "c": "Layered holiday candy"
+   },
+   {
+    "w": "SILENT NIGHT",
+    "c": "Carol first sung in 1818"
+   }
+  ]
+ },
+ {
+  "day": 17,
+  "title": "Baking Day",
+  "easy": [
+   {
+    "w": "COOKIE",
+    "c": "Baked treat"
+   },
+   {
+    "w": "OVEN",
+    "c": "Where you bake"
+   },
+   {
+    "w": "ICING",
+    "c": "Sweet topping"
+   },
+   {
+    "w": "GINGER",
+    "c": "Spicy root"
+   },
+   {
+    "w": "SUGAR",
+    "c": "Makes things sweet"
+   }
+  ],
+  "hard": [
+   {
+    "w": "GINGERBREAD HOUSE",
+    "c": "A building you can eat"
+   },
+   {
+    "w": "ROLLING PIN",
+    "c": "Baking tool"
+   },
+   {
+    "w": "COOKIE CUTTER",
+    "c": "Gives dough its shape"
+   },
+   {
+    "w": "POWDERED SUGAR",
+    "c": "Snowy sweet dust"
+   },
+   {
+    "w": "BAKING SHEET",
+    "c": "Flat pan for the oven"
+   }
+  ]
+ },
+ {
+  "day": 18,
+  "title": "Music Time",
+  "easy": [
+   {
+    "w": "BELLS",
+    "c": "They jingle"
+   },
+   {
+    "w": "CAROL",
+    "c": "Christmas song"
+   },
+   {
+    "w": "DRUM",
+    "c": "Tap it with sticks"
+   },
+   {
+    "w": "PIANO",
+    "c": "Black and white keys"
+   },
+   {
+    "w": "CHOIR",
+    "c": "Group of singers"
+   }
+  ],
+  "hard": [
+   {
+    "w": "JINGLE BELLS",
+    "c": "Famous sleigh song"
+   },
+   {
+    "w": "THE NUTCRACKER",
+    "c": "Holiday ballet"
+   },
+   {
+    "w": "SLEIGH BELLS",
+    "c": "They ring on a harness"
+   },
+   {
+    "w": "CHRISTMAS CAROLS",
+    "c": "Sung door to door"
+   },
+   {
+    "w": "DECK THE HALLS",
+    "c": "Carol with boughs of holly"
+   }
+  ]
+ },
+ {
+  "day": 19,
+  "title": "Holiday Spirit",
+  "easy": [
+   {
+    "w": "JOY",
+    "c": "Great happiness"
+   },
+   {
+    "w": "PEACE",
+    "c": "Calm and quiet"
+   },
+   {
+    "w": "HOPE",
+    "c": "Wishing for good"
+   },
+   {
+    "w": "LOVE",
+    "c": "Warm feeling for family"
+   },
+   {
+    "w": "CHEER",
+    "c": "Happy spirit"
+   }
+  ],
+  "hard": [
+   {
+    "w": "HOLIDAY SPIRIT",
+    "c": "Festive feeling"
+   },
+   {
+    "w": "FAMILY TRADITION",
+    "c": "Something done every year"
+   },
+   {
+    "w": "ACTS OF KINDNESS",
+    "c": "Being nice to others"
+   },
+   {
+    "w": "SEASONS GREETINGS",
+    "c": "Message on a card"
+   },
+   {
+    "w": "MERRY AND BRIGHT",
+    "c": "A cheerful wish"
+   }
+  ]
+ },
+ {
+  "day": 20,
+  "title": "Snowy Animals",
+  "easy": [
+   {
+    "w": "SEAL",
+    "c": "Barks by the ocean"
+   },
+   {
+    "w": "OWL",
+    "c": "Snowy bird"
+   },
+   {
+    "w": "MOOSE",
+    "c": "Huge antlers"
+   },
+   {
+    "w": "FOX",
+    "c": "Arctic animal with a white coat"
+   },
+   {
+    "w": "WALRUS",
+    "c": "Long tusks"
+   }
+  ],
+  "hard": [
+   {
+    "w": "NORTHERN LIGHTS",
+    "c": "Glowing night sky"
+   },
+   {
+    "w": "ARCTIC FOX",
+    "c": "White wild canine"
+   },
+   {
+    "w": "SNOWY OWL",
+    "c": "White bird of prey"
+   },
+   {
+    "w": "POLAR BEAR",
+    "c": "Largest land carnivore"
+   },
+   {
+    "w": "EMPEROR PENGUIN",
+    "c": "Biggest penguin"
+   }
+  ]
+ },
+ {
+  "day": 21,
+  "title": "Deck the Halls",
+  "easy": [
+   {
+    "w": "WREATH",
+    "c": "Ring on the door"
+   },
+   {
+    "w": "CANDLE",
+    "c": "Small flame"
+   },
+   {
+    "w": "HOLLY",
+    "c": "Red berries, prickly leaves"
+   },
+   {
+    "w": "LIGHTS",
+    "c": "They twinkle"
+   },
+   {
+    "w": "STAR",
+    "c": "Top of the tree"
+   }
+  ],
+  "hard": [
+   {
+    "w": "MISTLETOE",
+    "c": "Hanging plant"
+   },
+   {
+    "w": "POINSETTIA",
+    "c": "Red holiday plant"
+   },
+   {
+    "w": "TREE TOPPER",
+    "c": "Goes on the very top"
+   },
+   {
+    "w": "STRING OF LIGHTS",
+    "c": "Wrap it around the tree"
+   },
+   {
+    "w": "ORNAMENT HOOK",
+    "c": "Holds a bauble on a branch"
+   }
+  ]
+ },
+ {
+  "day": 22,
+  "title": "The Nice List",
+  "easy": [
+   {
+    "w": "NICE",
+    "c": "The good list"
+   },
+   {
+    "w": "KIND",
+    "c": "Caring"
+   },
+   {
+    "w": "HELP",
+    "c": "Lend a hand"
+   },
+   {
+    "w": "SHARE",
+    "c": "Give some away"
+   },
+   {
+    "w": "THANKS",
+    "c": "Say it for gifts"
+   }
+  ],
+  "hard": [
+   {
+    "w": "NAUGHTY OR NICE",
+    "c": "Santa's big question"
+   },
+   {
+    "w": "THANK YOU NOTE",
+    "c": "Written after getting gifts"
+   },
+   {
+    "w": "HELPING HANDS",
+    "c": "Pitching in"
+   },
+   {
+    "w": "GOOD MANNERS",
+    "c": "Please and thank you"
+   },
+   {
+    "w": "RANDOM ACT OF KINDNESS",
+    "c": "A surprise good deed"
+   }
+  ]
+ },
+ {
+  "day": 23,
+  "title": "Reindeer Names",
+  "easy": [
+   {
+    "w": "DASHER",
+    "c": "Reindeer name"
+   },
+   {
+    "w": "COMET",
+    "c": "Reindeer name"
+   },
+   {
+    "w": "CUPID",
+    "c": "Reindeer name"
+   },
+   {
+    "w": "VIXEN",
+    "c": "Reindeer name"
+   },
+   {
+    "w": "DANCER",
+    "c": "Reindeer name"
+   }
+  ],
+  "hard": [
+   {
+    "w": "PRANCER AND VIXEN",
+    "c": "Two reindeer"
+   },
+   {
+    "w": "DONNER AND BLITZEN",
+    "c": "Thunder and lightning"
+   },
+   {
+    "w": "ANTLERS AND HOOVES",
+    "c": "Reindeer parts"
+   },
+   {
+    "w": "FLYING REINDEER",
+    "c": "Magic animals"
+   },
+   {
+    "w": "NORTH POLE STABLES",
+    "c": "Where the reindeer sleep"
+   }
+  ]
+ },
+ {
+  "day": 24,
+  "title": "Christmas Eve",
+  "easy": [
+   {
+    "w": "EVE",
+    "c": "The night before"
+   },
+   {
+    "w": "ROOF",
+    "c": "The sleigh lands here"
+   },
+   {
+    "w": "SLEEP",
+    "c": "Go to bed!"
+   },
+   {
+    "w": "MILK",
+    "c": "Drink for Santa"
+   },
+   {
+    "w": "NIGHT",
+    "c": "When Santa comes"
+   }
+  ],
+  "hard": [
+   {
+    "w": "CHRISTMAS EVE",
+    "c": "December 24th"
+   },
+   {
+    "w": "COOKIES AND MILK",
+    "c": "Snack for Santa"
+   },
+   {
+    "w": "VISIONS OF SUGARPLUMS",
+    "c": "Danced in their heads"
+   },
+   {
+    "w": "NIGHT BEFORE CHRISTMAS",
+    "c": "Famous poem"
+   },
+   {
+    "w": "HUNG WITH CARE",
+    "c": "How the stockings were hung"
+   }
+  ]
+ },
+ {
+  "day": 25,
+  "title": "Merry Christmas",
+  "easy": [
+   {
+    "w": "GIFTS",
+    "c": "Presents"
+   },
+   {
+    "w": "TREE",
+    "c": "Decorated evergreen"
+   },
+   {
+    "w": "MERRY",
+    "c": "___ Christmas"
+   },
+   {
+    "w": "FAMILY",
+    "c": "Celebrate together"
+   },
+   {
+    "w": "TOYS",
+    "c": "Fun to play with"
+   }
+  ],
+  "hard": [
+   {
+    "w": "MERRY CHRISTMAS",
+    "c": "Holiday greeting"
+   },
+   {
+    "w": "CHRISTMAS MORNING",
+    "c": "Time to open gifts"
+   },
+   {
+    "w": "WRAPPING PAPER",
+    "c": "Torn off the presents"
+   },
+   {
+    "w": "HAPPY HOLIDAYS",
+    "c": "Seasonal wish"
+   },
+   {
+    "w": "CINNAMON ROLLS",
+    "c": "Christmas breakfast treat"
+   }
+  ]
+ }
+]

@@ -1,0 +1,35 @@
+.shop.santahouse{--shop:#7a1f2a;--paper:#f7efe4}
+.xwrap{width:min(760px,100%);margin:0 auto;padding:18px max(2vw,12px) 40px;display:flex;flex-direction:column;gap:14px;align-items:center}
+.xletter{position:relative;width:100%;box-sizing:border-box;background:#fffaf0;border-radius:6px;padding:70px clamp(20px,6vw,64px) 34px;margin-top:46px;box-shadow:0 14px 36px rgba(90,40,20,.2);border:2px solid #ead9b8;
+ background-image:repeating-linear-gradient(transparent 0 33px,rgba(180,150,110,.16) 33px 34px);font:18px/1.75 Georgia,'Times New Roman',serif;color:#3a2a18}
+.xletter::before{content:'';position:absolute;inset:8px;border:3px double #c9a227;border-radius:4px;pointer-events:none}
+.xsanta{position:absolute;top:-52px;left:50%;transform:translateX(-50%);width:104px;height:104px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25));animation:xbob 3s ease-in-out infinite}
+.xsanta svg{width:100%;height:100%}
+@keyframes xbob{50%{transform:translateX(-50%) translateY(-5px) rotate(-3deg)}}
+.xfrom{text-align:center;font-style:italic;font-size:14px;color:#8a6a40;margin:0 0 14px}
+.xdear{font:700 clamp(30px,5vw,40px)/1.2 'Mountains of Christmas',cursive;color:#7a1f2a;margin:0 0 8px}
+.xletter p{margin:0 0 12px}
+.xsign{font-style:italic;margin-top:20px!important}
+.xsign span{display:block;font:700 46px/1.1 'Mountains of Christmas',cursive;color:#7a1f2a;font-style:normal;transform:rotate(-4deg);transform-origin:left;margin-top:4px}
+.xbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.xbtn{min-height:50px;padding:8px 26px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 17px Fredoka,sans-serif;cursor:pointer}
+.santahouse .tb{min-height:50px;padding:8px 20px;border-radius:999px;border:2px solid #e3cdb2;background:#fff;font:600 16px Fredoka,sans-serif;color:#7a1f2a;cursor:pointer}
+.xbtn:focus-visible,.santahouse .tb:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.xmsg{margin:0;min-height:1.2em;color:#7a1f2a;text-align:center}
+.xbook{width:100%;background:#fff;border-radius:20px;padding:20px clamp(14px,4vw,30px) 24px;box-sizing:border-box;box-shadow:0 8px 24px rgba(90,40,20,.12);border-top:10px solid #2f9e5a}
+.xbook h3{margin:0 0 14px;text-align:center;font:700 34px/1.1 'Mountains of Christmas',cursive;color:#2f6e4a}
+.xbook h4{margin:20px 0 10px;font:600 18px Fredoka,sans-serif;color:#7a1f2a;text-align:center}
+.xpics{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.xpics figure{margin:0;width:150px;text-align:center}
+.xpics svg{width:150px;height:170px;display:block;background:linear-gradient(#eaf3fb,#fff);border-radius:16px}
+.xpics figcaption{margin-top:6px;font:600 16px Fredoka,sans-serif;color:#3a2a18}
+.xnone{width:150px;height:170px;display:grid;place-items:center;font-size:56px;background:#f4f1ec;border-radius:16px;opacity:.6}
+.xpics figure:has(.xnone) figcaption{font-weight:400;font-size:14px;color:#7a6a5a}
+.xstats{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.xstats li{background:#f6f1e8;border-radius:14px;padding:10px 6px;text-align:center}
+.xstats b{display:block;font:700 30px/1.1 Fredoka,sans-serif;color:#7a1f2a}.xstats span{font-size:14px;color:#5a4a3a}
+.xscores{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.xscores li{display:flex;align-items:baseline;gap:6px;background:#f7faf7;border:2px solid #dcebdf;border-radius:12px;padding:8px 12px}
+.xscores li{flex-wrap:wrap}.xscores span{flex:0 0 100%;font-size:14px;color:#5a6a5e}.xscores b{font:700 20px Fredoka,sans-serif;color:#1f7a4c}.xscores small{font-size:12px;color:#6a7a6e}
+.xnone2{text-align:center;color:#6a5a4a;margin:16px 0 0}
+@media(prefers-reduced-motion:reduce){.xsanta{animation:none}}

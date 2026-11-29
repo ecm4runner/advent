@@ -1,0 +1,25 @@
+.shop.gbgame{--shop:#8e5428;--paper:#fbeef0}
+.bwrap2{display:flex;gap:18px 30px;flex-wrap:wrap;justify-content:center;align-items:flex-start;padding:16px max(2vw,12px) 30px}
+.bstage{width:min(560px,100%);display:flex;flex-direction:column;gap:10px}
+@media(min-width:1000px){.bstage{position:sticky;top:96px}}
+.bframe{aspect-ratio:1;border-radius:18px;overflow:hidden;border:6px solid #fff;box-shadow:0 10px 30px rgba(90,40,30,.2);touch-action:none;user-select:none;-webkit-user-select:none}
+.bframe svg{display:block;width:100%;height:100%}
+.bframe .bit{cursor:grab}.bframe.pen{cursor:crosshair}.bframe.pen .bit{pointer-events:none}
+.bsel{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.bsel[hidden]{display:none}
+.bpanel{width:min(460px,100%);display:flex;flex-direction:column;gap:8px}
+.dlab{margin:6px 0 2px;font-weight:600;color:#6b3a1a}
+.bhouses{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bcandy{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:8px}
+.it{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px;border-radius:14px;border:3px solid #f0dcd4;background:#fff;font:500 14px Fredoka,sans-serif;color:#2a1a10;cursor:pointer}
+.it svg{width:100%;height:64px}.bcandy .it svg{height:48px}
+.it.on{border-color:#8e5428;box-shadow:0 0 0 2px #8e5428}
+.bpens{display:flex;flex-wrap:wrap;gap:8px}
+.tb{min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid #f0dcd4;background:#fff;font:600 15px Fredoka,sans-serif;color:#4a2a12;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.tb.on{border-color:#8e5428;background:#fff4e6;box-shadow:0 0 0 2px #8e5428}
+.tb.pen i{width:18px;height:18px;border-radius:50%;background:var(--c);border:2px solid #c9a77a}
+.tb.del{color:#b02a25}.tb.pr{background:#1f7a4c;border-color:#1f7a4c;color:#fff;justify-content:center}
+.drow3{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;margin-top:6px}.drow3 .tb{justify-content:center}
+.it:focus-visible,.tb:focus-visible{outline:3px solid #2f6ad0;outline-offset:2px}
+.bpanel .msg{margin:0;min-height:1.4em;font-weight:600;color:#1f6a43}
+.bcandy .it{background:#f6e3d3;border-color:#ecd0bd}
+.bwrap2{user-select:none;-webkit-user-select:none}

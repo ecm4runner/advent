@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>North Pole Advent Village</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+
+</head>
+<body>
+<header>
+  <div>
+    <p class="site">North Pole Advent Village</p>
+    <h1 id="head">Countdown to Santa</h1>
+    <div class="clock" id="clock">
+      <div class="unit"><b id="cd">0</b><span>days</span></div>
+      <div class="unit"><b id="ch">00</b><span>hours</span></div>
+      <div class="unit"><b id="cm">00</b><span>minutes</span></div>
+      <div class="unit"><b id="cs">00</b><span>seconds</span></div>
+    </div>
+  </div>
+  <nav class="track" aria-label="Santa trackers">
+    <p>Track Santa on Christmas Eve</p>
+    <a class="btn" href="https://www.noradsanta.org" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.6 2.3 7.1L12 16.2 5.7 20.6 8 13.5 2 8.9h7.6z"/></svg>NORAD Santa Tracker</a>
+    <a class="btn g" href="https://santatracker.google.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Santa Tracker</a>
+  </nav>
+</header>
+<p class="hint" id="hint"></p>
+<button type="button" class="findtoday" id="findToday" hidden>★ Find today's door</button>
+<svg id="scene" role="group" aria-label="North Pole village. Each building is an advent calendar door."></svg>
+<!--
+<footer>
+  <label for="prev">Builder preview:</label>
+  <select id="prev"></select>
+  <button id="reset" type="button">Reset opened doors</button>
+  <small>Preview is only for testing while we build. It pretends it's a different date so you can see how the village changes.</small>
+</footer>
+-->
+<div class="modal" id="modal" aria-hidden="true"><div class="card" role="dialog" aria-modal="true" aria-labelledby="mt" id="card"></div></div>
+<div id="tip" role="tooltip"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<script src="js/elf.js"></script>
+<script src="js/snowman-art.js"></script>
+<script src="js/village.js"></script>
+</body>
+</html>

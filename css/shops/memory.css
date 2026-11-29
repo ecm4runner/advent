@@ -1,0 +1,36 @@
+.shop.memory{--shop:#a8322e;--paper:#f3e6d8}
+.mwrap{width:min(900px,100%);margin:0 auto;padding:16px max(2vw,12px) 32px;display:flex;flex-direction:column;gap:14px}
+.mbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
+.mseg{display:flex;background:#e6d3bd;border-radius:999px;padding:4px}
+.mseg button{min-height:42px;padding:6px 16px;border:0;border-radius:999px;background:none;font:600 15px Fredoka,sans-serif;color:#5a3020;cursor:pointer}
+.mseg button.on{background:#a8322e;color:#fff}
+.mnew{min-height:46px;padding:6px 22px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 16px Fredoka,sans-serif;cursor:pointer}
+.mstats{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;font-size:16px;color:#4a2a1a;min-height:28px}
+.mstats b{font-size:20px;font-variant-numeric:tabular-nums}
+.mstats .best{color:#a8322e;font-weight:500}
+.mstats .pl{padding:2px 12px;border-radius:999px}.mstats .pl.on{background:#a8322e;color:#fff}
+.mboard{position:relative;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:clamp(6px,1.4vw,14px);width:100%;margin:0 auto}
+.mboard[data-mode="easy"]{max-width:min(600px,calc(100vh - 250px))}
+.mboard[data-mode="medium"]{max-width:min(560px,calc((100vh - 250px)*.75))}
+.mboard[data-mode="hard"]{max-width:min(860px,calc((100vh - 250px)*1.12))}
+@media(max-width:600px){.mboard[data-mode]{max-width:100%}}
+@media(max-width:600px){.mboard[data-mode="hard"]{--cols:4!important}}
+.mcard{aspect-ratio:3/4;padding:0;border:0;background:none;perspective:700px;cursor:pointer;border-radius:12px}
+.mcard .in{position:relative;display:block;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.mcard.up .in{transform:rotateY(180deg)}
+.mcard .back,.mcard .face{position:absolute;inset:0;border-radius:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 4px 10px rgba(60,20,10,.25)}
+.mcard .back{background:#b5302b;border:4px solid #fff;background-image:linear-gradient(45deg,transparent 46%,rgba(255,255,255,.55) 46% 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,rgba(255,255,255,.55) 46% 54%,transparent 54%);background-size:100% 100%}
+.mcard .back::after{content:"";position:absolute;inset:34% 30%;background:radial-gradient(circle,#f5c451 0 40%,transparent 42%)}
+.mcard .face{background:#fffaf0;border:4px solid #e6d3bd;transform:rotateY(180deg);display:grid;place-items:center}
+.mcard .face svg{width:78%;height:78%}
+.mcard.got .face{border-color:#2f9e5a;box-shadow:0 0 0 3px #2f9e5a,0 4px 12px rgba(47,158,90,.4)}
+.mcard:hover:not(.up) .in{transform:translateY(-3px)}
+.mcard:focus-visible,.mseg button:focus-visible,.mnew:focus-visible{outline:3px solid #2f6ad0;outline-offset:3px}
+.mwin{position:absolute;inset:-6px;display:grid;place-items:center;background:rgba(243,230,216,.82);border-radius:14px}
+.wcard{background:#fff;border:6px solid #a8322e;border-radius:20px;padding:22px 28px;text-align:center;box-shadow:0 14px 40px rgba(60,20,10,.3);max-width:340px}
+.wcard h3{font:700 36px/1.05 'Mountains of Christmas',cursive;color:#a8322e;margin:4px 0 6px}
+.wcard p{margin:0 0 14px;font-size:17px}
+.wstars{display:flex;justify-content:center;gap:6px;margin:0}
+.wstars svg{width:46px;height:46px;fill:#e6d3bd}.wstars svg.on{fill:#f5c451}
+.mhelp{text-align:center;margin:0;color:#6a4a3a;font-size:15px}
+@media(prefers-reduced-motion:reduce){.mcard .in{transition:none}}

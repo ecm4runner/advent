@@ -1,0 +1,43 @@
+.shop.wgame{--shop:#a8322e;--paper:#f7efe6}
+.xpick{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;scroll-snap-type:x proximity}
+.xchip{flex:none;scroll-snap-align:start;text-align:left;min-height:46px;padding:6px 14px;border-radius:12px;border:2px solid #c6d6ea;background:#fff;font:500 14px/1.2 Fredoka,sans-serif;color:#1d2d48;cursor:pointer}
+.xchip span{display:block;font-size:12px;font-weight:600;color:#2f5f9e}
+.xchip.on{background:#2f5f9e;border-color:#2f5f9e;color:#fff}
+.xchip.on span{color:#cfe0f5}
+.xchip .ok{color:#2f9e5a}
+.xchip.on .ok{color:#b8f0cc}
+.xchip:focus-visible,.xnav:focus-visible,.xbtns .tb:focus-visible,.xclues button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.xtop{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.xseg{display:flex;background:#d4e1f1;border-radius:999px;padding:4px}
+.xseg button{min-height:42px;padding:6px 20px;border:0;border-radius:999px;background:none;font:600 15px Fredoka,sans-serif;color:#1d3f70;cursor:pointer}
+.xseg button.on{background:#2f5f9e;color:#fff}
+.xseg button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.xmode{margin:0;font-size:15px;color:#3a5070}
+.xchip .ok{color:#2f9e5a;font-size:12px}
+.gwrap{width:min(1000px,100%);margin:0 auto;padding:14px max(2vw,12px) 30px;display:flex;flex-direction:column;gap:12px}
+.gmain{display:flex;gap:16px 30px;flex-wrap:wrap;justify-content:center;align-items:flex-start}
+.gstage{width:min(300px,100%);display:flex;flex-direction:column;gap:6px;align-items:center}
+.gsnow{width:100%;aspect-ratio:2/3;border-radius:18px;overflow:hidden;border:5px solid #fff;box-shadow:0 10px 26px rgba(90,40,20,.18)}
+.gsnow svg{display:block;width:100%;height:100%}
+.glives{margin:0;font-size:17px;color:#5a2a20}.glives b{font-size:22px}
+.gplay{width:min(560px,100%);display:flex;flex-direction:column;gap:12px}
+.gcount{margin:0;color:#7a4a3a;font-weight:500}
+.gcat{margin:0;font-size:19px;color:#2a1a10}
+.gword{display:flex;flex-wrap:wrap;gap:8px 22px;min-height:56px;align-items:flex-end}
+.gw{display:flex;gap:5px}
+.gw i{display:grid;place-items:center;width:clamp(26px,6vw,40px);height:clamp(36px,7.5vw,50px);border-bottom:4px solid #a8322e;font:700 clamp(20px,4.5vw,30px) Fredoka,sans-serif;font-style:normal;color:#2a1a10}
+.gw i.miss{color:#d63a35}
+.gkeys{display:flex;flex-direction:column;gap:6px;align-items:center}
+.gkeys div{display:flex;gap:5px;justify-content:center;width:100%}
+.gkeys button{flex:0 1 46px;min-width:0;height:48px;border-radius:10px;border:2px solid #e6d3bd;background:#fff;font:700 18px Fredoka,sans-serif;color:#2a1a10;cursor:pointer;padding:0}
+.gkeys button.hit{background:#2f9e5a;border-color:#2f9e5a;color:#fff}
+.gkeys button.miss{background:#eadbd3;border-color:#eadbd3;color:#a08a80;text-decoration:line-through}
+.gkeys button:disabled{cursor:default}
+.gkeys button:focus-visible,.tb:focus-visible,.cbtn:focus-visible{outline:3px solid #2f6ad0;outline-offset:2px}
+.gact .tb,.gsum .tb{min-height:44px;padding:6px 16px;border-radius:12px;border:2px solid #e6d3bd;background:#fff;font:600 15px Fredoka,sans-serif;color:#5a3020;cursor:pointer}
+.gact .tb:disabled{opacity:.45;cursor:default}
+.gfb .verdict{font-size:20px;font-weight:600;margin:4px 0 10px}.verdict.ok{color:#1f7a4c}.verdict.no{color:#b02a25}
+.cbtn{min-height:48px;padding:8px 26px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 17px Fredoka,sans-serif;cursor:pointer}
+.gsum h3{font:700 34px/1.1 'Mountains of Christmas',cursive;color:#a8322e;margin:0 0 6px}
+.gsum p{margin:0 0 12px;font-size:17px}
+@media(max-width:700px){.gstage{width:min(220px,60%)}.gkeys button{height:44px;font-size:16px}}

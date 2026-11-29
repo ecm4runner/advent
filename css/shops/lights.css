@@ -1,0 +1,40 @@
+.shop.lightgame{--shop:#1d3566;--paper:#eef1f8}
+.gwrap{width:min(860px,100%);margin:0 auto;padding:14px max(2vw,12px) 30px;display:flex;flex-direction:column;gap:12px;align-items:center}
+.gtop{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;width:100%}
+.lightgame .xseg{display:flex;background:#d4e1f1;border-radius:999px;padding:4px}
+.lightgame .xseg button{min-height:42px;padding:6px 22px;border:0;border-radius:999px;background:none;font:600 15px Fredoka,sans-serif;color:#1d3f70;cursor:pointer}
+.lightgame .xseg button.on{background:#1d3566;color:#fff}
+.lightgame .xseg button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.glevel{font-size:16px;color:#2a3a5a}.glevel b{font-size:20px}
+.gmain{display:flex;gap:18px;align-items:flex-end;justify-content:center;width:100%}
+.gtower{width:110px;flex:none}.gtower svg{width:100%;display:block}
+.gboard{width:min(560px,100%,calc(100vh - 290px));min-width:250px}
+#gsvg{display:block;width:100%;height:auto;outline:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}
+.gc{cursor:pointer}
+.gbg{fill:#22345f;transition:fill .3s}
+.gc:hover .gbg{fill:#2b4176}
+.gc.on .gbg{fill:#26406e}
+.grot{transform-origin:50px 50px;transform-box:view-box;transition:transform .18s ease-out}
+.gw0{stroke:#0b1430;stroke-width:22;fill:none}.gj0{fill:#0b1430}.gj{fill:#6b7a94;transition:fill .25s}.gc.on .gj{fill:#ffd95a}
+.gw{stroke:#6b7a94;stroke-width:12;fill:none;transition:stroke .25s}
+.gc.on .gw{stroke:#ffd95a;filter:drop-shadow(0 0 5px rgba(255,217,90,.8))}
+.gbb{fill:#3a4562;stroke:#0b1430;stroke-width:4;transition:fill .25s}
+.gbs{stroke:rgba(255,255,255,.35);stroke-width:4;fill:none;stroke-linecap:round}
+.gc.on .gbb{fill:var(--b);filter:drop-shadow(0 0 9px var(--b))}
+.gc.on .gbs{stroke:rgba(255,255,255,.75)}
+.gc.flash .gbg{animation:gflash .9s}
+@keyframes gflash{30%{fill:#5a7ac0}}
+.gcur{fill:none;stroke:#f08a24;stroke-width:6;opacity:0;pointer-events:none}
+#gsvg.kb:focus .gcur{opacity:1}
+.gwin .gc.on .gbb{animation:twinkle 1.2s ease-in-out infinite}
+.gwin .gc:nth-child(3n) .gbb{animation-delay:.4s}.gwin .gc:nth-child(3n+1) .gbb{animation-delay:.8s}
+@keyframes twinkle{50%{opacity:.55}}
+.gwin .gc{cursor:default}
+.gmsg{margin:0;min-height:1.5em;font-size:18px;color:#1d3566;text-align:center}
+.gbtns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.lightgame .tb{min-height:46px;padding:6px 18px;border-radius:12px;border:2px solid #c9d4e8;background:#fff;font:600 16px Fredoka,sans-serif;color:#1d3566;cursor:pointer}
+.gbtn{min-height:48px;padding:8px 30px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 18px Fredoka,sans-serif;cursor:pointer}
+.lightgame .tb:focus-visible,.gbtn:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.ghelp{margin:0;font-size:15px;color:#4a5a78;text-align:center}
+@media(max-width:600px){.gtower{width:64px}.gmain{gap:8px}.gboard{width:min(100%,calc(100vw - 96px))}}
+@media(prefers-reduced-motion:reduce){.grot{transition:none}.gwin .gc.on .gbb{animation:none}}

@@ -1,0 +1,1890 @@
+[
+ {
+  "day": 10,
+  "title": "Cocoa Corner",
+  "easy": [
+   {
+    "q": "What color is Santa's suit?",
+    "a": [
+     "Red",
+     "Blue",
+     "Purple",
+     "Orange"
+    ],
+    "hint": "Same color as a stop sign.",
+    "fact": "Santa's red suit became famous through Christmas pictures and ads in the 1800s and 1900s."
+   },
+   {
+    "q": "Where does Santa live?",
+    "a": [
+     "The North Pole",
+     "The South Pole",
+     "The Moon",
+     "Hawaii"
+    ],
+    "hint": "It's very cold and very far north.",
+    "fact": "In the stories, Santa's workshop sits at the snowy North Pole."
+   },
+   {
+    "q": "What do people often put on top of hot cocoa?",
+    "a": [
+     "Marshmallows",
+     "Pickles",
+     "Ketchup",
+     "Sand"
+    ],
+    "hint": "They're white, soft and squishy.",
+    "fact": "Marshmallows float because they are full of tiny air bubbles."
+   },
+   {
+    "q": "How many days are in December?",
+    "a": [
+     "31",
+     "30",
+     "28",
+     "25"
+    ],
+    "hint": "Same number as January.",
+    "fact": "December has 31 days, and Christmas is on the 25th."
+   },
+   {
+    "q": "What do people hang by the fireplace for Santa to fill?",
+    "a": [
+     "Stockings",
+     "Shoes",
+     "Hats",
+     "Backpacks"
+    ],
+    "hint": "It's shaped like a giant sock.",
+    "fact": "A legend says Saint Nicholas once dropped gold coins down a chimney, and they landed in stockings drying by the fire."
+   }
+  ],
+  "hard": [
+   {
+    "q": "Chocolate drinks trace back to which ancient civilizations?",
+    "a": [
+     "The Maya and Aztecs",
+     "The Romans and Greeks",
+     "The Vikings",
+     "The ancient Chinese"
+    ],
+    "hint": "Think Central America.",
+    "fact": "The Maya and Aztecs drank chocolate, often spiced and not sweet at all."
+   },
+   {
+    "q": "Cocoa beans come from which tree?",
+    "a": [
+     "Cacao",
+     "Coconut palm",
+     "Oak",
+     "Maple"
+    ],
+    "hint": "The name sounds a lot like cocoa.",
+    "fact": "Cacao pods grow right on the trunk of the tree, and each pod holds dozens of beans."
+   },
+   {
+    "q": "Which country grows the most cocoa beans?",
+    "a": [
+     "Ivory Coast (Côte d'Ivoire)",
+     "Switzerland",
+     "Belgium",
+     "Canada"
+    ],
+    "hint": "It's in West Africa.",
+    "fact": "Ivory Coast grows roughly 40 percent of the world's cocoa. Switzerland and Belgium are famous for making chocolate, not growing it."
+   },
+   {
+    "q": "Peppermint is a natural cross between watermint and which other mint?",
+    "a": [
+     "Spearmint",
+     "Catnip",
+     "Basil",
+     "Lavender"
+    ],
+    "hint": "It's a mint flavor of chewing gum.",
+    "fact": "Peppermint is a hybrid of watermint and spearmint."
+   },
+   {
+    "q": "The first marshmallows were made using what?",
+    "a": [
+     "Sap from the marsh mallow plant's root",
+     "Maple tree sap",
+     "Birch bark",
+     "Sugar cane juice"
+    ],
+    "hint": "The candy's name is the clue.",
+    "fact": "Ancient Egyptians used marsh mallow root. Today's marshmallows use gelatin instead."
+   }
+  ]
+ },
+ {
+  "day": 11,
+  "title": "Snow Day",
+  "easy": [
+   {
+    "q": "What do you need to build a snowman?",
+    "a": [
+     "Snow",
+     "Sand",
+     "Leaves",
+     "Mud"
+    ],
+    "hint": "It falls from the sky in winter.",
+    "fact": "Wet, sticky snow is the best for rolling snowman balls."
+   },
+   {
+    "q": "What is a snowman's nose usually made of?",
+    "a": [
+     "A carrot",
+     "A banana",
+     "A pencil",
+     "A cookie"
+    ],
+    "hint": "It's orange and crunchy.",
+    "fact": "Carrots are popular noses because they're pointy, orange and easy to find in the kitchen."
+   },
+   {
+    "q": "How many sides or points does a snowflake have?",
+    "a": [
+     "6",
+     "4",
+     "5",
+     "8"
+    ],
+    "hint": "Same as the number of legs on an insect.",
+    "fact": "Snowflakes have six sides because of the way water molecules link together when they freeze."
+   },
+   {
+    "q": "What do you ride down a snowy hill?",
+    "a": [
+     "A sled",
+     "A bicycle",
+     "A canoe",
+     "A tractor"
+    ],
+    "hint": "It has runners or a smooth bottom.",
+    "fact": "Sleds have been used for thousands of years to carry people and things across snow."
+   },
+   {
+    "q": "What happens to snow when it gets warm?",
+    "a": [
+     "It melts",
+     "It turns to sand",
+     "It gets bigger",
+     "It turns pink"
+    ],
+    "hint": "It turns back into water.",
+    "fact": "Snow melts into water when the temperature rises above freezing."
+   }
+  ],
+  "hard": [
+   {
+    "q": "What is a deep pile of snow blown by the wind called?",
+    "a": [
+     "A drift",
+     "A flurry",
+     "Sleet",
+     "Graupel"
+    ],
+    "hint": "It rhymes with 'gift'.",
+    "fact": "Snowdrifts can pile up many feet high against fences and buildings."
+   },
+   {
+    "q": "In the U.S., a storm must have strong winds and very low visibility for how long to count as a blizzard?",
+    "a": [
+     "3 hours",
+     "30 minutes",
+     "1 full day",
+     "10 minutes"
+    ],
+    "hint": "Longer than a movie, shorter than a school day.",
+    "fact": "The National Weather Service says a blizzard needs strong winds and visibility under a quarter mile for 3 hours or more."
+   },
+   {
+    "q": "The first Winter Olympics were held in 1924 in which country?",
+    "a": [
+     "France",
+     "Norway",
+     "United States",
+     "Japan"
+    ],
+    "hint": "The town was Chamonix.",
+    "fact": "The 1924 Winter Games were held in Chamonix, France."
+   },
+   {
+    "q": "Which Vermont farmer photographed thousands of snowflakes up close?",
+    "a": [
+     "Wilson Bentley",
+     "Albert Einstein",
+     "Isaac Newton",
+     "Thomas Edison"
+    ],
+    "hint": "His nickname was 'Snowflake'.",
+    "fact": "Wilson 'Snowflake' Bentley took the first photos of single snowflakes in 1885."
+   },
+   {
+    "q": "In which sled race do you slide feet-first, lying on your back?",
+    "a": [
+     "Luge",
+     "Skeleton",
+     "Bobsled",
+     "Curling"
+    ],
+    "hint": "It's a French word for a small sled.",
+    "fact": "In luge you go feet-first on your back. In skeleton you go head-first on your stomach!"
+   }
+  ]
+ },
+ {
+  "day": 12,
+  "title": "Winter Weather",
+  "easy": [
+   {
+    "q": "Which season comes after fall?",
+    "a": [
+     "Winter",
+     "Spring",
+     "Summer",
+     "Fall again"
+    ],
+    "hint": "It's the coldest season.",
+    "fact": "Winter in the northern half of the world begins in late December."
+   },
+   {
+    "q": "What do we call frozen water?",
+    "a": [
+     "Ice",
+     "Steam",
+     "Juice",
+     "Fog"
+    ],
+    "hint": "You put it in a cold drink.",
+    "fact": "Water freezes into ice at 32°F (0°C)."
+   },
+   {
+    "q": "What do you wear on your hands to keep them warm?",
+    "a": [
+     "Mittens",
+     "Socks",
+     "Earmuffs",
+     "Boots"
+    ],
+    "hint": "Your thumb gets its own spot.",
+    "fact": "Mittens are often warmer than gloves because your fingers keep each other warm."
+   },
+   {
+    "q": "Where do icicles usually hang?",
+    "a": [
+     "From the edges of roofs",
+     "Under the ground",
+     "Inside the oven",
+     "On the moon"
+    ],
+    "hint": "Look up at the house.",
+    "fact": "Icicles form when melting snow drips and refreezes."
+   },
+   {
+    "q": "Which animal sleeps through much of the winter?",
+    "a": [
+     "Bear",
+     "Penguin",
+     "Reindeer",
+     "Owl"
+    ],
+    "hint": "It's big, furry and loves honey.",
+    "fact": "Bears go into a deep winter sleep in their dens, living off stored fat."
+   }
+  ],
+  "hard": [
+   {
+    "q": "In the Northern Hemisphere, the winter solstice usually falls on which date?",
+    "a": [
+     "December 21 or 22",
+     "December 25",
+     "January 1",
+     "November 30"
+    ],
+    "hint": "Just a few days before Christmas.",
+    "fact": "The winter solstice is the shortest day and longest night of the year."
+   },
+   {
+    "q": "At what temperature does water freeze in Fahrenheit?",
+    "a": [
+     "32°F",
+     "0°F",
+     "212°F",
+     "100°F"
+    ],
+    "hint": "It's 0 in Celsius.",
+    "fact": "Water freezes at 32°F and boils at 212°F."
+   },
+   {
+    "q": "Which of these is NOT frozen precipitation?",
+    "a": [
+     "Dew",
+     "Sleet",
+     "Hail",
+     "Graupel"
+    ],
+    "hint": "You find it on the grass on summer mornings.",
+    "fact": "Dew is liquid water that forms on cool surfaces. Sleet, hail and graupel are all icy."
+   },
+   {
+    "q": "Earth is closest to the Sun in which month?",
+    "a": [
+     "January",
+     "July",
+     "March",
+     "October"
+    ],
+    "hint": "Surprisingly, it's during northern winter.",
+    "fact": "Seasons come from Earth's tilt, not its distance. We're actually closest to the Sun in early January."
+   },
+   {
+    "q": "What is 'lake-effect snow'?",
+    "a": [
+     "Snow made when cold air passes over warmer lake water",
+     "Snow that only falls on lakes",
+     "Melted snow that fills lakes",
+     "Snow made by machines"
+    ],
+    "hint": "The lake adds moisture to the air.",
+    "fact": "Cold air picks up moisture from warmer lakes, then dumps it as heavy snow downwind, like near the Great Lakes."
+   }
+  ]
+ },
+ {
+  "day": 13,
+  "title": "Deck the Halls",
+  "easy": [
+   {
+    "q": "What goes on top of a Christmas tree?",
+    "a": [
+     "A star or an angel",
+     "A shoe",
+     "A pumpkin",
+     "A fish"
+    ],
+    "hint": "It sits at the very top and often shines.",
+    "fact": "Tree toppers have been popular since the 1800s."
+   },
+   {
+    "q": "What kind of tree is a Christmas tree?",
+    "a": [
+     "An evergreen",
+     "A palm tree",
+     "An apple tree",
+     "A cactus"
+    ],
+    "hint": "It stays green all winter.",
+    "fact": "Firs, spruces and pines are popular Christmas trees because they keep their needles."
+   },
+   {
+    "q": "What twinkles on a Christmas tree?",
+    "a": [
+     "Lights",
+     "Noodles",
+     "Spoons",
+     "Socks"
+    ],
+    "hint": "You plug them in.",
+    "fact": "Before electric lights, people put real candles on their trees!"
+   },
+   {
+    "q": "Which plant has prickly leaves and red berries?",
+    "a": [
+     "Holly",
+     "Rose",
+     "Tulip",
+     "Sunflower"
+    ],
+    "hint": "It's in the song 'Deck the Halls'.",
+    "fact": "Holly stays green in winter, which made it a symbol of life during the cold months."
+   },
+   {
+    "q": "What are the round, shiny tree decorations called?",
+    "a": [
+     "Ornaments",
+     "Pancakes",
+     "Marbles",
+     "Buttons"
+    ],
+    "hint": "You hang them on the branches.",
+    "fact": "Glass ornaments were first made in Lauscha, Germany, in the 1800s."
+   }
+  ],
+  "hard": [
+   {
+    "q": "The Christmas tree tradition is most closely linked to which country?",
+    "a": [
+     "Germany",
+     "Japan",
+     "Brazil",
+     "Egypt"
+    ],
+    "hint": "Think of the 'Tannenbaum'.",
+    "fact": "Germans were decorating trees in their homes by the 1500s and 1600s."
+   },
+   {
+    "q": "Which royal couple helped make Christmas trees popular in Britain in the 1840s?",
+    "a": [
+     "Queen Victoria and Prince Albert",
+     "Henry VIII and Anne Boleyn",
+     "King George III and Queen Charlotte",
+     "Elizabeth I and Sir Walter Raleigh"
+    ],
+    "hint": "The husband was German.",
+    "fact": "An 1848 drawing of Queen Victoria's family around a tree started a craze across Britain."
+   },
+   {
+    "q": "In 1882, the first electric Christmas tree lights were shown by a partner of which inventor?",
+    "a": [
+     "Thomas Edison",
+     "Nikola Tesla",
+     "Alexander Graham Bell",
+     "Benjamin Franklin"
+    ],
+    "hint": "He's famous for the light bulb.",
+    "fact": "Edward Johnson, who worked with Edison, lit his tree with 80 red, white and blue bulbs."
+   },
+   {
+    "q": "Poinsettias are originally from which country?",
+    "a": [
+     "Mexico",
+     "China",
+     "Norway",
+     "Australia"
+    ],
+    "hint": "They're called 'Flor de Nochebuena' there.",
+    "fact": "They're named after Joel Poinsett, a U.S. ambassador who brought them north in the 1820s."
+   },
+   {
+    "q": "Tinsel was first made from what?",
+    "a": [
+     "Real silver",
+     "Plastic",
+     "Paper",
+     "Glass"
+    ],
+    "hint": "It's a precious metal.",
+    "fact": "Tinsel was invented in Germany around 1610, using thin strips of real silver."
+   }
+  ]
+ },
+ {
+  "day": 14,
+  "title": "Santa's Workshop",
+  "easy": [
+   {
+    "q": "Who helps Santa make the toys?",
+    "a": [
+     "Elves",
+     "Dragons",
+     "Pirates",
+     "Mermaids"
+    ],
+    "hint": "They have pointy ears.",
+    "fact": "In the stories, elves work all year in Santa's workshop."
+   },
+   {
+    "q": "What sound does a toy train make?",
+    "a": [
+     "Choo-choo!",
+     "Moo!",
+     "Quack!",
+     "Oink!"
+    ],
+    "hint": "It comes from the steam engine.",
+    "fact": "The 'choo-choo' sound comes from puffs of steam escaping a steam engine."
+   },
+   {
+    "q": "Which tool do you use to bang in a nail?",
+    "a": [
+     "A hammer",
+     "A spoon",
+     "A comb",
+     "A brush"
+    ],
+    "hint": "You swing it.",
+    "fact": "Hammers are one of the oldest tools people have ever used."
+   },
+   {
+    "q": "What do you call a toy bear you cuddle?",
+    "a": [
+     "A teddy bear",
+     "A paper bear",
+     "A bubble bear",
+     "A soap bear"
+    ],
+    "hint": "It's named after a president.",
+    "fact": "Teddy bears were named after President Theodore 'Teddy' Roosevelt."
+   },
+   {
+    "q": "Which toy goes up and down on a string?",
+    "a": [
+     "A yo-yo",
+     "A kite",
+     "A doll",
+     "A puzzle"
+    ],
+    "hint": "Its name says the same word twice.",
+    "fact": "Yo-yos are one of the oldest toys in the world, going back to ancient Greece."
+   }
+  ],
+  "hard": [
+   {
+    "q": "The teddy bear is named after which U.S. president?",
+    "a": [
+     "Theodore Roosevelt",
+     "George Washington",
+     "Abraham Lincoln",
+     "Thomas Jefferson"
+    ],
+    "hint": "His nickname was Teddy.",
+    "fact": "In 1902, Roosevelt refused to shoot a captured bear on a hunting trip, which inspired the toy."
+   },
+   {
+    "q": "'LEGO' comes from a Danish phrase meaning what?",
+    "a": [
+     "Play well",
+     "Build big",
+     "Little bricks",
+     "Toy box"
+    ],
+    "hint": "In Danish: 'leg godt'.",
+    "fact": "The LEGO company was founded in Denmark in 1932."
+   },
+   {
+    "q": "The Slinky was invented by accident by an engineer working with what?",
+    "a": [
+     "Springs for ship instruments",
+     "Car engines",
+     "Kites",
+     "Bicycle chains"
+    ],
+    "hint": "He was working for the Navy.",
+    "fact": "Richard James knocked a spring off a shelf in 1943 and watched it 'walk'."
+   },
+   {
+    "q": "Which board game has properties called Boardwalk and Park Place?",
+    "a": [
+     "Monopoly",
+     "Clue",
+     "Risk",
+     "Scrabble"
+    ],
+    "hint": "You buy houses and hotels.",
+    "fact": "The street names come from Atlantic City, New Jersey."
+   },
+   {
+    "q": "The Rubik's Cube was invented in 1974 in which country?",
+    "a": [
+     "Hungary",
+     "Japan",
+     "United States",
+     "Germany"
+    ],
+    "hint": "The inventor was Ernő Rubik.",
+    "fact": "Ernő Rubik was a Hungarian design teacher who built it to help explain 3D shapes."
+   }
+  ]
+ },
+ {
+  "day": 15,
+  "title": "Night Before Christmas",
+  "easy": [
+   {
+    "q": "What do kids often leave out for Santa?",
+    "a": [
+     "Cookies and milk",
+     "Pizza",
+     "Soup",
+     "Ice cubes"
+    ],
+    "hint": "A sweet snack and a drink.",
+    "fact": "Leaving snacks for Santa became popular in the United States in the 1930s."
+   },
+   {
+    "q": "What do some families leave out for the reindeer?",
+    "a": [
+     "Carrots",
+     "Socks",
+     "Candy wrappers",
+     "Rocks"
+    ],
+    "hint": "It's orange and crunchy.",
+    "fact": "Reindeer love a snack, and carrots are an easy treat to leave on the porch."
+   },
+   {
+    "q": "What does Santa say when he laughs?",
+    "a": [
+     "Ho ho ho!",
+     "Ha ha hee!",
+     "Woof woof!",
+     "Yippee!"
+    ],
+    "hint": "Three of the same word.",
+    "fact": "Santa's deep 'Ho ho ho' is one of the most famous laughs in the world."
+   },
+   {
+    "q": "How does Santa get into houses in the stories?",
+    "a": [
+     "Down the chimney",
+     "Through the mailbox",
+     "Out of a balloon",
+     "By boat"
+    ],
+    "hint": "Think about the fireplace.",
+    "fact": "The famous 1823 poem helped make the chimney Santa's front door."
+   },
+   {
+    "q": "When does Santa deliver presents?",
+    "a": [
+     "At night",
+     "At lunchtime",
+     "After school",
+     "At sunrise"
+    ],
+    "hint": "When everyone is asleep.",
+    "fact": "Santa visits on Christmas Eve, while children are sleeping."
+   }
+  ],
+  "hard": [
+   {
+    "q": "The poem 'A Visit from St. Nicholas' ('Twas the Night Before Christmas) was first published in what year?",
+    "a": [
+     "1823",
+     "1776",
+     "1901",
+     "1950"
+    ],
+    "hint": "About 200 years ago.",
+    "fact": "It first appeared, without the author's name, in a New York newspaper in 1823."
+   },
+   {
+    "q": "In that poem, how many reindeer pull the sleigh?",
+    "a": [
+     "Eight",
+     "Six",
+     "Nine",
+     "Twelve"
+    ],
+    "hint": "Count Dasher, Dancer, Prancer, Vixen, Comet, Cupid…",
+    "fact": "The poem named eight reindeer. Rudolph wasn't added until 1939."
+   },
+   {
+    "q": "Who wrote 'A Christmas Carol' in 1843?",
+    "a": [
+     "Charles Dickens",
+     "Mark Twain",
+     "Jane Austen",
+     "Lewis Carroll"
+    ],
+    "hint": "He also wrote 'Oliver Twist'.",
+    "fact": "Dickens wrote the book in just six weeks."
+   },
+   {
+    "q": "In 'A Christmas Carol,' what is Scrooge's first name?",
+    "a": [
+     "Ebenezer",
+     "Jacob",
+     "Bob",
+     "Fred"
+    ],
+    "hint": "It starts with E.",
+    "fact": "Jacob Marley was his partner, Bob Cratchit his clerk and Fred his nephew."
+   },
+   {
+    "q": "Counting Marley, how many ghosts visit Scrooge?",
+    "a": [
+     "Four",
+     "Three",
+     "Two",
+     "Five"
+    ],
+    "hint": "Marley plus the ghosts of Past, Present and Yet to Come.",
+    "fact": "Jacob Marley's ghost warns Scrooge that three more spirits are coming."
+   }
+  ]
+ },
+ {
+  "day": 16,
+  "title": "Bundle Up",
+  "easy": [
+   {
+    "q": "What do you wear on your head in winter?",
+    "a": [
+     "A warm hat",
+     "Sunglasses",
+     "Flip-flops",
+     "A swim cap"
+    ],
+    "hint": "It might have a pom-pom.",
+    "fact": "A wool hat traps a layer of warm air around your head, which keeps you cozy."
+   },
+   {
+    "q": "What do you wrap around your neck when it's cold?",
+    "a": [
+     "A scarf",
+     "A belt",
+     "A sock",
+     "A glove"
+    ],
+    "hint": "It's long and cozy.",
+    "fact": "Scarves have been worn for thousands of years, even by ancient Roman soldiers."
+   },
+   {
+    "q": "What should you wear on your feet in the snow?",
+    "a": [
+     "Boots",
+     "Sandals",
+     "Slippers",
+     "Swim flippers"
+    ],
+    "hint": "They're tall and waterproof.",
+    "fact": "Good snow boots keep your feet warm and dry."
+   },
+   {
+    "q": "What keeps your ears warm?",
+    "a": [
+     "Earmuffs",
+     "Bracelets",
+     "Sunglasses",
+     "Rings"
+    ],
+    "hint": "They're fuzzy and go over your ears.",
+    "fact": "Earmuffs were invented in 1873 by a 15-year-old in Maine named Chester Greenwood."
+   },
+   {
+    "q": "What's the name for a funny, colorful holiday sweater?",
+    "a": [
+     "An ugly Christmas sweater",
+     "A pizza sweater",
+     "A swim sweater",
+     "A tuxedo"
+    ],
+    "hint": "It's 'ugly' on purpose!",
+    "fact": "Ugly sweater parties became a big trend in the early 2000s."
+   }
+  ],
+  "hard": [
+   {
+    "q": "Cashmere wool comes from which animal?",
+    "a": [
+     "Goats",
+     "Sheep",
+     "Rabbits",
+     "Camels"
+    ],
+    "hint": "They live in the mountains of Asia.",
+    "fact": "Cashmere comes from the soft undercoat of goats, first raised in the Kashmir region."
+   },
+   {
+    "q": "The parka was first made by which people?",
+    "a": [
+     "Inuit and other Arctic peoples",
+     "Ancient Romans",
+     "Vikings",
+     "Aztecs"
+    ],
+    "hint": "They live in the far north.",
+    "fact": "Arctic peoples made parkas from caribou and seal skin to survive extreme cold."
+   },
+   {
+    "q": "Which fabric is made from the flax plant?",
+    "a": [
+     "Linen",
+     "Wool",
+     "Silk",
+     "Fleece"
+    ],
+    "hint": "It's often used for tablecloths.",
+    "fact": "Linen is one of the oldest fabrics in the world, used in ancient Egypt."
+   },
+   {
+    "q": "Polar fleece is usually made from what?",
+    "a": [
+     "Polyester, sometimes from recycled bottles",
+     "Cotton",
+     "Silk",
+     "Leather"
+    ],
+    "hint": "It's a type of plastic fiber.",
+    "fact": "Fleece was invented in 1979, and some is made from recycled plastic bottles."
+   },
+   {
+    "q": "In 1873, earmuffs were invented by a teenager from which state?",
+    "a": [
+     "Maine",
+     "Florida",
+     "Texas",
+     "California"
+    ],
+    "hint": "It's the most northeastern state.",
+    "fact": "Chester Greenwood's hometown of Farmington, Maine, still celebrates him every December."
+   }
+  ]
+ },
+ {
+  "day": 17,
+  "title": "Holiday Baking",
+  "easy": [
+   {
+    "q": "Where do you bake cookies?",
+    "a": [
+     "In the oven",
+     "In the freezer",
+     "In the bathtub",
+     "In the mailbox"
+    ],
+    "hint": "It gets very hot.",
+    "fact": "Most cookies bake at around 350°F."
+   },
+   {
+    "q": "Which spice gives gingerbread its name?",
+    "a": [
+     "Ginger",
+     "Salt",
+     "Pepper",
+     "Garlic"
+    ],
+    "hint": "It's right in the name!",
+    "fact": "Ginger is a root that tastes spicy and warm."
+   },
+   {
+    "q": "What do you use to roll out cookie dough?",
+    "a": [
+     "A rolling pin",
+     "A hairbrush",
+     "A paintbrush",
+     "A crayon"
+    ],
+    "hint": "You roll it back and forth.",
+    "fact": "Rolling dough to an even thickness helps cookies bake evenly."
+   },
+   {
+    "q": "What do you call the sweet topping you spread on cookies?",
+    "a": [
+     "Icing",
+     "Gravy",
+     "Mustard",
+     "Soup"
+    ],
+    "hint": "It's also called frosting.",
+    "fact": "Royal icing is made with powdered sugar and egg whites, and it dries hard."
+   },
+   {
+    "q": "What shape is a gingerbread man?",
+    "a": [
+     "A little person",
+     "A fish",
+     "A car",
+     "A boat"
+    ],
+    "hint": "He has arms and legs.",
+    "fact": "Queen Elizabeth I is said to have had gingerbread made to look like her guests."
+   }
+  ],
+  "hard": [
+   {
+    "q": "Which dark syrup gives gingerbread its rich flavor?",
+    "a": [
+     "Molasses",
+     "Maple syrup",
+     "Honey",
+     "Corn syrup"
+    ],
+    "hint": "It's made while refining sugar.",
+    "fact": "Molasses is the thick syrup left after sugar is taken out of sugarcane."
+   },
+   {
+    "q": "Baking soda is the common name for which chemical?",
+    "a": [
+     "Sodium bicarbonate",
+     "Sodium chloride",
+     "Calcium carbonate",
+     "Citric acid"
+    ],
+    "hint": "Its other name has 'bicarb' in it.",
+    "fact": "Sodium chloride is table salt. Baking soda makes bubbles that help dough rise."
+   },
+   {
+    "q": "Which spice comes from the inner bark of a tree?",
+    "a": [
+     "Cinnamon",
+     "Nutmeg",
+     "Ginger",
+     "Cloves"
+    ],
+    "hint": "It's rolled into sticks.",
+    "fact": "Cinnamon sticks are curls of dried bark."
+   },
+   {
+    "q": "Cloves are actually dried what?",
+    "a": [
+     "Flower buds",
+     "Seeds",
+     "Roots",
+     "Leaves"
+    ],
+    "hint": "They would have bloomed.",
+    "fact": "Cloves are the unopened flower buds of the clove tree."
+   },
+   {
+    "q": "Gingerbread houses became popular in Germany after which fairy tale?",
+    "a": [
+     "Hansel and Gretel",
+     "Cinderella",
+     "Snow White",
+     "Rapunzel"
+    ],
+    "hint": "The witch's house was made of sweets.",
+    "fact": "The Brothers Grimm published 'Hansel and Gretel' in 1812."
+   }
+  ]
+ },
+ {
+  "day": 18,
+  "title": "Carols and Music",
+  "easy": [
+   {
+    "q": "What do carolers do?",
+    "a": [
+     "Sing songs",
+     "Bake pies",
+     "Ride bikes",
+     "Build snowmen"
+    ],
+    "hint": "They go door to door.",
+    "fact": "Caroling is a centuries-old tradition of singing for neighbors."
+   },
+   {
+    "q": "Which of these jingles?",
+    "a": [
+     "Sleigh bells",
+     "A tuba",
+     "A drum",
+     "A violin"
+    ],
+    "hint": "They're on a horse's harness.",
+    "fact": "Sleigh bells warned people that a quiet sleigh was coming through the snow."
+   },
+   {
+    "q": "Which instrument has black and white keys?",
+    "a": [
+     "Piano",
+     "Drum",
+     "Guitar",
+     "Flute"
+    ],
+    "hint": "You press the keys with your fingers.",
+    "fact": "A standard piano has 88 keys."
+   },
+   {
+    "q": "What is a group of singers called?",
+    "a": [
+     "A choir",
+     "A herd",
+     "A flock",
+     "A school"
+    ],
+    "hint": "It sounds like 'quire'.",
+    "fact": "Choirs often sing in parts: soprano, alto, tenor and bass."
+   },
+   {
+    "q": "Which instrument do you play with sticks?",
+    "a": [
+     "Drum",
+     "Trumpet",
+     "Harp",
+     "Clarinet"
+    ],
+    "hint": "Boom, boom, boom!",
+    "fact": "Drums are one of the oldest instruments, used for thousands of years."
+   }
+  ],
+  "hard": [
+   {
+    "q": "In 1965, 'Jingle Bells' became one of the first songs played where?",
+    "a": [
+     "In space",
+     "Underwater",
+     "At the South Pole",
+     "On Mount Everest"
+    ],
+    "hint": "Astronauts were involved.",
+    "fact": "Gemini 6 astronauts played it on a small harmonica and bells they had sneaked aboard."
+   },
+   {
+    "q": "'Silent Night' was first performed in 1818 in which country?",
+    "a": [
+     "Austria",
+     "England",
+     "United States",
+     "France"
+    ],
+    "hint": "The village was Oberndorf.",
+    "fact": "It was first played on guitar because, the story goes, the church organ was broken."
+   },
+   {
+    "q": "Who composed the music for the ballet 'The Nutcracker'?",
+    "a": [
+     "Tchaikovsky",
+     "Mozart",
+     "Beethoven",
+     "Bach"
+    ],
+    "hint": "He was Russian.",
+    "fact": "'The Nutcracker' premiered in St. Petersburg in 1892."
+   },
+   {
+    "q": "In 'The Twelve Days of Christmas,' what is given on the first day?",
+    "a": [
+     "A partridge in a pear tree",
+     "Two turtle doves",
+     "Five golden rings",
+     "A drummer drumming"
+    ],
+    "hint": "It's a bird in a fruit tree.",
+    "fact": "The song first appeared in print in England in 1780."
+   },
+   {
+    "q": "The 'Dance of the Sugar Plum Fairy' is famous for which twinkly instrument?",
+    "a": [
+     "Celesta",
+     "Tuba",
+     "Banjo",
+     "Bagpipes"
+    ],
+    "hint": "It looks like a small piano but sounds like bells.",
+    "fact": "Tchaikovsky kept the newly invented celesta a secret so other composers wouldn't use it first."
+   }
+  ]
+ },
+ {
+  "day": 19,
+  "title": "Holiday Spirit",
+  "easy": [
+   {
+    "q": "What do people say to each other on Christmas?",
+    "a": [
+     "Merry Christmas!",
+     "Happy Halloween!",
+     "Happy Birthday!",
+     "Trick or treat!"
+    ],
+    "hint": "Merry means happy.",
+    "fact": "People say Merry Christmas in hundreds of languages around the world."
+   },
+   {
+    "q": "What's a kind thing to do at Christmas?",
+    "a": [
+     "Share with others",
+     "Hide all the cookies",
+     "Stay grumpy",
+     "Break the toys"
+    ],
+    "hint": "Think of giving.",
+    "fact": "Lots of families volunteer, donate toys or help neighbors during the holidays."
+   },
+   {
+    "q": "Which colors are most often used for Christmas decorations?",
+    "a": [
+     "Red and green",
+     "Orange and black",
+     "Brown and gray",
+     "Pink and yellow"
+    ],
+    "hint": "Think holly leaves and berries.",
+    "fact": "Red and green come from holly and evergreens, which stay colorful in winter."
+   },
+   {
+    "q": "What do people mail to friends at Christmas?",
+    "a": [
+     "Cards",
+     "Rocks",
+     "Sandwiches",
+     "Snowballs"
+    ],
+    "hint": "They fold open and have a message inside.",
+    "fact": "Billions of Christmas cards are mailed every year."
+   },
+   {
+    "q": "What is the name of Santa's wife?",
+    "a": [
+     "Mrs. Claus",
+     "Mrs. Snow",
+     "Mrs. Frost",
+     "Mrs. Bell"
+    ],
+    "hint": "She has the same last name as Santa.",
+    "fact": "Mrs. Claus first showed up in stories in the 1800s."
+   }
+  ],
+  "hard": [
+   {
+    "q": "The first commercial Christmas card was made in 1843 in which country?",
+    "a": [
+     "England",
+     "United States",
+     "Germany",
+     "France"
+    ],
+    "hint": "It was sold in London.",
+    "fact": "Sir Henry Cole had 1,000 cards printed because he was too busy to write letters."
+   },
+   {
+    "q": "The word 'Noel' comes from a word meaning what?",
+    "a": [
+     "Birth",
+     "Snow",
+     "Gift",
+     "Bell"
+    ],
+    "hint": "It comes from the Latin 'natalis'.",
+    "fact": "Noel comes through French from the Latin word for birth or birthday."
+   },
+   {
+    "q": "In 'Xmas,' the X stands for which Greek letter?",
+    "a": [
+     "Chi",
+     "Pi",
+     "Omega",
+     "Alpha"
+    ],
+    "hint": "It looks like an X.",
+    "fact": "Chi (Χ) is the first letter of 'Christ' in Greek."
+   },
+   {
+    "q": "Boxing Day is celebrated on which date?",
+    "a": [
+     "December 26",
+     "December 24",
+     "January 6",
+     "December 31"
+    ],
+    "hint": "The day after Christmas.",
+    "fact": "Boxing Day is a holiday in the UK, Canada, Australia and other countries."
+   },
+   {
+    "q": "In which country is fried chicken a popular Christmas dinner tradition?",
+    "a": [
+     "Japan",
+     "Italy",
+     "Mexico",
+     "Norway"
+    ],
+    "hint": "It began with a 1970s ad campaign there.",
+    "fact": "Families in Japan often order their Christmas chicken weeks in advance."
+   }
+  ]
+ },
+ {
+  "day": 20,
+  "title": "Animals of the North",
+  "easy": [
+   {
+    "q": "Which animals pull Santa's sleigh?",
+    "a": [
+     "Reindeer",
+     "Horses",
+     "Dogs",
+     "Cats"
+    ],
+    "hint": "They have antlers.",
+    "fact": "Reindeer are well suited to the cold, with thick fur and wide hooves for snow."
+   },
+   {
+    "q": "What color is a polar bear's fur?",
+    "a": [
+     "White",
+     "Brown",
+     "Black",
+     "Purple"
+    ],
+    "hint": "Same color as snow.",
+    "fact": "Polar bears blend into the ice to sneak up on seals."
+   },
+   {
+    "q": "Which bird can't fly but is an amazing swimmer?",
+    "a": [
+     "Penguin",
+     "Robin",
+     "Eagle",
+     "Parrot"
+    ],
+    "hint": "It looks like it's wearing a tuxedo.",
+    "fact": "Penguins use their flippers like wings to fly through the water."
+   },
+   {
+    "q": "Where do almost all wild penguins live?",
+    "a": [
+     "In the southern half of the world",
+     "At the North Pole",
+     "In the desert",
+     "In the jungle"
+    ],
+    "hint": "Not near Santa!",
+    "fact": "Penguins live in the Southern Hemisphere, so they never meet polar bears in the wild."
+   },
+   {
+    "q": "What are the colorful lights in the night sky near the North Pole called?",
+    "a": [
+     "The northern lights",
+     "Rainbows",
+     "Fireworks",
+     "Sunbeams"
+    ],
+    "hint": "Their direction is in the name.",
+    "fact": "The northern lights glow green, pink and purple when particles from the Sun hit our air."
+   }
+  ],
+  "hard": [
+   {
+    "q": "What color is a polar bear's skin under its fur?",
+    "a": [
+     "Black",
+     "White",
+     "Pink",
+     "Gray"
+    ],
+    "hint": "It's the opposite of the fur.",
+    "fact": "Black skin soaks up the sun's warmth, and the fur isn't really white either: each hair is clear."
+   },
+   {
+    "q": "Which reindeer grow antlers?",
+    "a": [
+     "Both males and females",
+     "Only males",
+     "Only babies",
+     "None of them"
+    ],
+    "hint": "Reindeer are special among deer.",
+    "fact": "Reindeer are the only deer where females grow antlers too."
+   },
+   {
+    "q": "What is the scientific name for the northern lights?",
+    "a": [
+     "Aurora borealis",
+     "Aurora australis",
+     "Ursa major",
+     "Nimbostratus"
+    ],
+    "hint": "'Borealis' means northern.",
+    "fact": "Aurora australis is the name for the southern lights."
+   },
+   {
+    "q": "Which whale is called the 'unicorn of the sea'?",
+    "a": [
+     "Narwhal",
+     "Beluga",
+     "Orca",
+     "Humpback"
+    ],
+    "hint": "It has one long tusk.",
+    "fact": "The narwhal's tusk is actually a long tooth that can grow up to 10 feet."
+   },
+   {
+    "q": "What color does an Arctic fox's coat usually turn in winter?",
+    "a": [
+     "White",
+     "Red",
+     "Black",
+     "Green"
+    ],
+    "hint": "It's camouflage.",
+    "fact": "In summer most Arctic foxes are brown or gray, then they turn white for snowy months."
+   }
+  ]
+ },
+ {
+  "day": 21,
+  "title": "Christmas Around the World",
+  "easy": [
+   {
+    "q": "What hangs on the front door at Christmas?",
+    "a": [
+     "A wreath",
+     "An umbrella",
+     "A kite",
+     "A basket"
+    ],
+    "hint": "It's a ring of greenery.",
+    "fact": "Wreaths are round, a shape some people say stands for things that never end."
+   },
+   {
+    "q": "What do people burn in a fireplace?",
+    "a": [
+     "Firewood",
+     "Ice cubes",
+     "Snowballs",
+     "Crayons"
+    ],
+    "hint": "It comes from trees.",
+    "fact": "Dry, seasoned wood burns hotter and cleaner than fresh wood."
+   },
+   {
+    "q": "Christmas is on December what?",
+    "a": [
+     "25th",
+     "1st",
+     "31st",
+     "13th"
+    ],
+    "hint": "Five days before the 30th.",
+    "fact": "Many countries celebrate on December 25, but some celebrate on January 7."
+   },
+   {
+    "q": "'Feliz Navidad' means Merry Christmas in which language?",
+    "a": [
+     "Spanish",
+     "French",
+     "German",
+     "Japanese"
+    ],
+    "hint": "It's spoken in Mexico and Spain.",
+    "fact": "In French it's 'Joyeux Noël,' and in German it's 'Frohe Weihnachten.'"
+   },
+   {
+    "q": "What is a gingerbread house made of?",
+    "a": [
+     "Cookies and candy",
+     "Bricks",
+     "Wood",
+     "Glass"
+    ],
+    "hint": "You can eat it!",
+    "fact": "The record-holding gingerbread houses are big enough for people to walk inside."
+   }
+  ],
+  "hard": [
+   {
+    "q": "In Italy, which kind witch brings gifts on January 6?",
+    "a": [
+     "La Befana",
+     "Frau Holle",
+     "Baba Yaga",
+     "The Snow Queen"
+    ],
+    "hint": "She rides a broomstick.",
+    "fact": "La Befana leaves sweets for good children and lumps of coal (often candy) for naughty ones."
+   },
+   {
+    "q": "In the Netherlands, how does Sinterklaas arrive each year?",
+    "a": [
+     "By steamboat",
+     "By sleigh",
+     "By train",
+     "By hot air balloon"
+    ],
+    "hint": "He comes across the water.",
+    "fact": "Sinterklaas arrives by steamboat in mid-November, with a big parade."
+   },
+   {
+    "q": "In Australia, Christmas falls in which season?",
+    "a": [
+     "Summer",
+     "Winter",
+     "Spring",
+     "Fall"
+    ],
+    "hint": "Australia is in the Southern Hemisphere.",
+    "fact": "Many Australians celebrate with a beach day or a barbecue."
+   },
+   {
+    "q": "Which country sends a Christmas tree to London's Trafalgar Square every year?",
+    "a": [
+     "Norway",
+     "Sweden",
+     "Canada",
+     "Germany"
+    ],
+    "hint": "It's a thank-you gift since 1947.",
+    "fact": "Norway sends the tree to thank Britain for its help during World War II."
+   },
+   {
+    "q": "In Iceland, the 'Christmas Book Flood' means giving what on Christmas Eve?",
+    "a": [
+     "Books",
+     "Shoes",
+     "Candles",
+     "Fish"
+    ],
+    "hint": "Then everyone reads all night.",
+    "fact": "It's called Jólabókaflóð, and many Icelanders spend Christmas Eve reading in bed."
+   }
+  ]
+ },
+ {
+  "day": 22,
+  "title": "The Nice List",
+  "easy": [
+   {
+    "q": "Santa keeps two lists. What is the good one called?",
+    "a": [
+     "The nice list",
+     "The spice list",
+     "The rice list",
+     "The mice list"
+    ],
+    "hint": "The opposite of naughty.",
+    "fact": "Being kind, helpful and honest is how you get on the nice list."
+   },
+   {
+    "q": "What do naughty kids supposedly get in their stocking?",
+    "a": [
+     "Coal",
+     "Diamonds",
+     "Puppies",
+     "Bikes"
+    ],
+    "hint": "It's black and used to burn in stoves.",
+    "fact": "Coal used to be a common thing to burn for heat, so it was an easy 'gift' in old stories."
+   },
+   {
+    "q": "What's the magic word when you ask for something?",
+    "a": [
+     "Please",
+     "Abracadabra",
+     "Hurry",
+     "Mine"
+    ],
+    "hint": "Good manners!",
+    "fact": "Saying please and thank you are some of the first manners people learn."
+   },
+   {
+    "q": "What do elves wear on their feet in pictures?",
+    "a": [
+     "Curly, pointy shoes",
+     "Swim flippers",
+     "Roller skates",
+     "Rain boots"
+    ],
+    "hint": "The toes curl up.",
+    "fact": "Pointy elf shoes look a lot like real medieval shoes called 'poulaines.'"
+   },
+   {
+    "q": "What should you say when you get a gift?",
+    "a": [
+     "Thank you!",
+     "Is that all?",
+     "Boo!",
+     "Goodbye!"
+    ],
+    "hint": "Show you're grateful.",
+    "fact": "Writing thank-you notes after the holidays is a kind tradition."
+   }
+  ],
+  "hard": [
+   {
+    "q": "Saint Nicholas, who inspired Santa, was a bishop in Myra, in which present-day country?",
+    "a": [
+     "Turkey",
+     "Norway",
+     "Germany",
+     "Finland"
+    ],
+    "hint": "It's where Europe meets Asia.",
+    "fact": "Saint Nicholas lived in the 300s and was known for secret gift-giving."
+   },
+   {
+    "q": "Which company's 1930s ads helped make the modern image of Santa famous?",
+    "a": [
+     "Coca-Cola",
+     "McDonald's",
+     "Ford",
+     "Kellogg's"
+    ],
+    "hint": "Santa drank their soda in the paintings.",
+    "fact": "Haddon Sundblom painted Santa for these ads starting in 1931, but red-suited Santas existed before that."
+   },
+   {
+    "q": "Cartoonist Thomas Nast drew famous early pictures of Santa for which magazine?",
+    "a": [
+     "Harper's Weekly",
+     "Time",
+     "Life",
+     "Vogue"
+    ],
+    "hint": "It was published weekly in the 1800s.",
+    "fact": "Nast drew Santa for decades, starting in 1863, and gave him the North Pole workshop."
+   },
+   {
+    "q": "The name 'Santa Claus' comes from which Dutch name for Saint Nicholas?",
+    "a": [
+     "Sinterklaas",
+     "Kris Kringle",
+     "Père Noël",
+     "Ded Moroz"
+    ],
+    "hint": "Say it fast and it sounds like Santa Claus.",
+    "fact": "Dutch settlers brought Sinterklaas to New York (once called New Amsterdam)."
+   },
+   {
+    "q": "'Kris Kringle' comes from a German word meaning what?",
+    "a": [
+     "Christ Child",
+     "Jolly man",
+     "Gift bringer",
+     "Winter king"
+    ],
+    "hint": "In German it's 'Christkind'.",
+    "fact": "Over time, 'Christkindl' was misheard in America as Kris Kringle."
+   }
+  ]
+ },
+ {
+  "day": 23,
+  "title": "Reindeer Games",
+  "easy": [
+   {
+    "q": "How many reindeer pull the sleigh in the famous 1823 poem?",
+    "a": [
+     "8",
+     "3",
+     "20",
+     "1"
+    ],
+    "hint": "Two times four.",
+    "fact": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and Blitzen."
+   },
+   {
+    "q": "What grows on a reindeer's head?",
+    "a": [
+     "Antlers",
+     "Feathers",
+     "Leaves",
+     "Flowers"
+    ],
+    "hint": "They look like tree branches.",
+    "fact": "Reindeer shed their antlers every year and grow new ones."
+   },
+   {
+    "q": "Which reindeer's name is also something that streaks across space?",
+    "a": [
+     "Comet",
+     "Dasher",
+     "Vixen",
+     "Dancer"
+    ],
+    "hint": "It has a glowing tail.",
+    "fact": "Comets are balls of ice and dust that grow tails near the Sun."
+   },
+   {
+    "q": "Which reindeer shares a name with the Valentine's Day angel with a bow?",
+    "a": [
+     "Cupid",
+     "Comet",
+     "Blitzen",
+     "Prancer"
+    ],
+    "hint": "He shoots arrows of love.",
+    "fact": "Cupid comes from the Roman god of love."
+   },
+   {
+    "q": "What did the reindeer do on the roof in the poem?",
+    "a": [
+     "Prancing and pawing",
+     "Splashing",
+     "Singing",
+     "Sleeping"
+    ],
+    "hint": "Little hooves tapping.",
+    "fact": "The narrator heard 'the prancing and pawing of each little hoof.'"
+   }
+  ],
+  "hard": [
+   {
+    "q": "In North America, wild reindeer are called what?",
+    "a": [
+     "Caribou",
+     "Elk",
+     "Moose",
+     "Antelope"
+    ],
+    "hint": "It's the same species.",
+    "fact": "Reindeer and caribou are the same animal. Reindeer is the name used in Europe and for tame herds."
+   },
+   {
+    "q": "A reindeer's eyes change color in winter to help it see. Which color?",
+    "a": [
+     "Blue",
+     "Red",
+     "Green",
+     "Purple"
+    ],
+    "hint": "Like the color of the sky.",
+    "fact": "Their eyes shift from gold in summer to deep blue in the dark Arctic winter."
+   },
+   {
+    "q": "What do reindeer mostly eat in winter?",
+    "a": [
+     "Lichen",
+     "Fish",
+     "Pine cones",
+     "Berries"
+    ],
+    "hint": "It's sometimes called reindeer moss.",
+    "fact": "Reindeer can smell lichen buried under the snow and dig it out with their hooves."
+   },
+   {
+    "q": "What sound do reindeer make when they walk?",
+    "a": [
+     "A clicking sound",
+     "A whistle",
+     "A buzz",
+     "A ding"
+    ],
+    "hint": "It comes from their feet.",
+    "fact": "A tendon in their feet clicks with each step, which helps herds stay together in snowstorms."
+   },
+   {
+    "q": "In the original 1823 poem, two reindeer were named 'Dunder' and 'Blixem.' What do these Dutch words mean?",
+    "a": [
+     "Thunder and lightning",
+     "Snow and ice",
+     "Fast and faster",
+     "Moon and star"
+    ],
+    "hint": "Stormy weather!",
+    "fact": "Later versions changed them to Donner and Blitzen, the German words for thunder and lightning."
+   }
+  ]
+ },
+ {
+  "day": 24,
+  "title": "Christmas Eve",
+  "easy": [
+   {
+    "q": "On which night does Santa deliver presents?",
+    "a": [
+     "Christmas Eve",
+     "Halloween",
+     "New Year's Day",
+     "Valentine's Day"
+    ],
+    "hint": "The night before Christmas.",
+    "fact": "Santa travels around the world in one night, following midnight from east to west."
+   },
+   {
+    "q": "Where do you hang your stocking?",
+    "a": [
+     "By the fireplace",
+     "In the bathtub",
+     "On the car",
+     "In the fridge"
+    ],
+    "hint": "Near the chimney.",
+    "fact": "Stockings were 'hung by the chimney with care' in the famous poem."
+   },
+   {
+    "q": "What should kids do on Christmas Eve so Santa can come?",
+    "a": [
+     "Go to sleep",
+     "Stay awake all night",
+     "Lock the chimney",
+     "Hide the cookies"
+    ],
+    "hint": "Close your eyes!",
+    "fact": "Santa only comes when everyone is asleep."
+   },
+   {
+    "q": "Which group tracks Santa's flight every Christmas Eve?",
+    "a": [
+     "NORAD",
+     "The zoo",
+     "The library",
+     "The bakery"
+    ],
+    "hint": "Check the button at the top of this page!",
+    "fact": "NORAD watches the skies over North America and has tracked Santa since 1955."
+   },
+   {
+    "q": "What does Santa carry the toys in?",
+    "a": [
+     "A big sack",
+     "A shoebox",
+     "A lunchbox",
+     "A bucket"
+    ],
+    "hint": "It's thrown over his shoulder.",
+    "fact": "Santa's sack is magic: it never runs out of room!"
+   }
+  ],
+  "hard": [
+   {
+    "q": "NORAD's Santa tracking began in 1955 because of what?",
+    "a": [
+     "A misprinted phone number in a newspaper ad",
+     "A radar mistake",
+     "A letter to the president",
+     "A TV show"
+    ],
+    "hint": "Kids called the wrong number.",
+    "fact": "A store ad printed a wrong number, and kids reached Colonel Harry Shoup, who checked 'the radar' for Santa."
+   },
+   {
+    "q": "In France, what is the special late-night Christmas Eve dinner called?",
+    "a": [
+     "Réveillon",
+     "Fondue",
+     "Brunch",
+     "Bastille"
+    ],
+    "hint": "It comes from the word for waking up.",
+    "fact": "Réveillon means 'waking,' since the meal lasts long past midnight."
+   },
+   {
+    "q": "The famous 1914 Christmas truce, when soldiers stopped fighting, happened during which war?",
+    "a": [
+     "World War I",
+     "World War II",
+     "The Civil War",
+     "The Korean War"
+    ],
+    "hint": "It was the first world war.",
+    "fact": "Soldiers sang carols, swapped gifts and even played soccer between the trenches."
+   },
+   {
+    "q": "How many standard time zones are there around the world?",
+    "a": [
+     "24",
+     "4",
+     "100",
+     "7"
+    ],
+    "hint": "One for each hour of the day.",
+    "fact": "There are 24 standard time zones, though some places use half-hour or 45-minute offsets."
+   },
+   {
+    "q": "In the poem, Santa's sleigh is described as what size?",
+    "a": [
+     "Miniature",
+     "Gigantic",
+     "Invisible",
+     "Golden"
+    ],
+    "hint": "The reindeer are 'tiny' too.",
+    "fact": "The narrator sees 'a miniature sleigh, and eight tiny reindeer.'"
+   }
+  ]
+ },
+ {
+  "day": 25,
+  "title": "Merry Christmas!",
+  "easy": [
+   {
+    "q": "What do people open on Christmas morning?",
+    "a": [
+     "Presents",
+     "Umbrellas",
+     "Sandwiches",
+     "Lunchboxes"
+    ],
+    "hint": "They're wrapped under the tree.",
+    "fact": "Many families take turns opening gifts so everyone can watch."
+   },
+   {
+    "q": "Which bird is a popular Christmas dinner?",
+    "a": [
+     "Turkey",
+     "Parrot",
+     "Penguin",
+     "Pigeon"
+    ],
+    "hint": "It's also served on Thanksgiving.",
+    "fact": "In the UK and Europe, goose was the traditional Christmas bird before turkey."
+   },
+   {
+    "q": "What do you say to everyone today?",
+    "a": [
+     "Merry Christmas!",
+     "Happy Halloween!",
+     "Trick or treat!",
+     "Happy Easter!"
+    ],
+    "hint": "It's December 25!",
+    "fact": "Merry Christmas! You made it through the whole Advent Village!"
+   },
+   {
+    "q": "What do you call the paper on presents?",
+    "a": [
+     "Wrapping paper",
+     "Newspaper",
+     "Sandpaper",
+     "Wallpaper"
+    ],
+    "hint": "You tear it off!",
+    "fact": "Decorated wrapping paper became popular in the early 1900s."
+   },
+   {
+    "q": "Which red-and-white striped candy is shaped like a hook?",
+    "a": [
+     "A candy cane",
+     "A lollipop",
+     "A gumdrop",
+     "A jelly bean"
+    ],
+    "hint": "It hangs on the tree.",
+    "fact": "Candy canes were plain white for a long time. The red stripes came around 1900."
+   }
+  ],
+  "hard": [
+   {
+    "q": "How many gifts are given in total in 'The Twelve Days of Christmas'?",
+    "a": [
+     "364",
+     "78",
+     "144",
+     "12"
+    ],
+    "hint": "Add up every gift on every day.",
+    "fact": "That's nearly one gift for every day of the year!"
+   },
+   {
+    "q": "A 'bûche de Noël' is a cake shaped like what?",
+    "a": [
+     "A Yule log",
+     "A star",
+     "A bell",
+     "A tree"
+    ],
+    "hint": "It's French for Christmas log.",
+    "fact": "The cake honors the old tradition of burning a Yule log on Christmas Eve."
+   },
+   {
+    "q": "Christmas became a U.S. federal holiday in what year?",
+    "a": [
+     "1870",
+     "1776",
+     "1920",
+     "1950"
+    ],
+    "hint": "President Ulysses S. Grant signed it.",
+    "fact": "It was made official in 1870, along with New Year's Day, Independence Day and Thanksgiving."
+   },
+   {
+    "q": "Christmas crackers, pulled apart at dinner with a 'snap,' were invented in which country?",
+    "a": [
+     "England",
+     "Italy",
+     "China",
+     "Mexico"
+    ],
+    "hint": "A London candy maker created them.",
+    "fact": "Tom Smith invented them in the 1840s, inspired by French bonbons wrapped in twisted paper."
+   },
+   {
+    "q": "What did the very first text message, sent in 1992, say?",
+    "a": [
+     "Merry Christmas",
+     "Hello world",
+     "Happy New Year",
+     "Call me"
+    ],
+    "hint": "Perfect for today!",
+    "fact": "Engineer Neil Papworth sent it from a computer to a phone on December 3, 1992."
+   }
+  ]
+ }
+]

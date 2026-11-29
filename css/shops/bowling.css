@@ -1,0 +1,27 @@
+.shop.bowlgame{--shop:#7a1f3a;--paper:#f8eef2}
+.bwrap{width:min(560px,100%);margin:0 auto;padding:12px 12px 28px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.bowlgame .xseg{display:flex;background:#f0d6e0;border-radius:999px;padding:4px}
+.bowlgame .xseg button{min-height:42px;padding:6px 18px;border:0;border-radius:999px;background:none;font:600 15px Fredoka,sans-serif;color:#7a1f3a;cursor:pointer}
+.bowlgame .xseg button.on{background:#7a1f3a;color:#fff}
+.bowlgame .xseg button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.bcard{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:min(100%,calc((100vh - 330px)*.75 + 60px));min-width:280px;border:3px solid #7a1f3a;border-radius:12px;overflow:hidden;background:#fff}
+.bfr{display:flex;flex-direction:column;align-items:center;border-right:2px solid #e6c6d2;padding:2px 0 4px;min-height:58px}
+.bfr:last-child{border-right:0;background:#fbeef3}
+.bfr.cur{background:#fff6d6}
+.bfn{font-size:12px;color:#7a1f3a;font-weight:600}
+.brl{font-size:15px;color:#3a2a30;letter-spacing:.06em;min-height:20px;font-weight:600}
+.bfr b{font-size:20px;color:#1f2a24;font-variant-numeric:tabular-nums}
+.bstage{position:relative;width:min(100%,calc((100vh - 330px)*.75));min-width:260px;aspect-ratio:3/4;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(90,20,50,.25);border:5px solid #fff}
+#bcanvas{display:block;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.bover{position:absolute;inset:0;display:grid;place-items:center;background:rgba(248,238,242,.75);padding:14px}
+.bover[hidden]{display:none}
+.bcardx{background:#fff;border:6px solid #7a1f3a;border-radius:20px;padding:18px 24px;text-align:center;box-shadow:0 14px 40px rgba(90,20,50,.25);max-width:320px}
+.bcardx h3{font:700 40px/1.05 'Mountains of Christmas',cursive;color:#7a1f3a;margin:0 0 6px}
+.bcardx p{margin:0 0 12px;color:#4a3a40}
+.bbig{font:700 48px/1 Fredoka,sans-serif!important;color:#1f7a4c!important}.bbig small{font-size:18px;color:#6a5a60}
+.bctl{display:flex;gap:12px;align-items:center}
+.bowlgame .tb{width:54px;min-height:50px;border-radius:14px;border:2px solid #e6c6d2;background:#fff;font-size:20px;color:#7a1f3a;cursor:pointer}
+.bbtn{min-height:52px;min-width:150px;padding:8px 30px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 19px Fredoka,sans-serif;cursor:pointer}
+.bbtn:disabled{opacity:.45;cursor:default}
+.bowlgame .tb:focus-visible,.bbtn:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.bhelp{margin:0;font-size:15px;color:#6a4a58;text-align:center;max-width:460px}

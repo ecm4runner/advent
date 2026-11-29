@@ -1,0 +1,26 @@
+.shop.traingame{--shop:#a8322e;--paper:#f6eee6}
+.cwrap{width:min(520px,100%);margin:0 auto;padding:14px 12px 28px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.chud{display:flex;justify-content:space-between;align-items:center;width:min(100%,calc((100vh - 210px)*.75));font-size:17px;color:#5a1a20}
+.chud b{font-size:24px;font-variant-numeric:tabular-nums}
+#chearts{display:flex;gap:4px}#chearts svg{width:26px;height:24px;fill:#e8d4d8}#chearts svg.on{fill:#d63a35}
+.cstage{position:relative;width:min(100%,calc((100vh - 210px)*.75));aspect-ratio:15/19;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(120,20,40,.2);border:5px solid #fff}
+#tcanvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+#tcanvas:focus-visible{box-shadow:inset 0 0 0 4px #2f6ad0}
+.cover{position:absolute;inset:0;display:grid;place-items:center;background:rgba(255,240,244,.78);padding:14px}
+.cover[hidden]{display:none}
+.ccard{background:#fff;border:6px solid #a8322e;border-radius:20px;padding:18px 24px;text-align:center;box-shadow:0 14px 40px rgba(90,20,30,.25);max-width:330px}
+.ccard h3{font:700 38px/1.05 'Mountains of Christmas',cursive;color:#a8322e;margin:0 0 8px}
+.ccard p{margin:0 0 14px;font-size:17px}
+.clegend{list-style:none;margin:0 0 14px;padding:0;text-align:left;display:grid;gap:4px}
+.clegend li{display:flex;align-items:center;gap:10px;font-size:16px}
+.clegend canvas{width:44px;height:44px;flex:none}
+.cbtn{min-height:48px;padding:8px 28px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 17px Fredoka,sans-serif;cursor:pointer}
+.cbtn:focus-visible{outline:3px solid #2f6ad0;outline-offset:3px}
+.chelp{margin:0;color:#7a4a50;font-size:15px;text-align:center}
+@media(max-width:600px){.chud,.cstage{width:min(100%,calc((100vh - 190px)*.75))}}
+.ccard .small{font-size:15px;color:#6a4a3a}
+.tpad{display:none;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(2,56px);gap:8px;justify-content:center}
+.tpad button{border:0;border-radius:14px;background:#a8322e;color:#fff;font-size:24px;cursor:pointer;box-shadow:0 4px 0 #6e1b19;touch-action:manipulation}
+.tpad button:active{transform:translateY(3px);box-shadow:0 1px 0 #6e1b19}
+.tpad [data-d="up"]{grid-column:2;grid-row:1}.tpad [data-d="left"]{grid-column:1;grid-row:2}.tpad [data-d="down"]{grid-column:2;grid-row:2}.tpad [data-d="right"]{grid-column:3;grid-row:2}
+@media(pointer:coarse),(max-width:700px){.tpad{display:grid}.cstage,.chud{width:min(100%,calc((100vh - 330px)*15/19))}}

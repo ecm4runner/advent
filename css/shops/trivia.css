@@ -1,0 +1,50 @@
+.shop.triviagame{--shop:#7a4a2a;--paper:#f6ede3}
+.xpick{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;scroll-snap-type:x proximity}
+.xchip{flex:none;scroll-snap-align:start;text-align:left;min-height:46px;padding:6px 14px;border-radius:12px;border:2px solid #c6d6ea;background:#fff;font:500 14px/1.2 Fredoka,sans-serif;color:#1d2d48;cursor:pointer}
+.xchip span{display:block;font-size:12px;font-weight:600;color:#2f5f9e}
+.xchip.on{background:#2f5f9e;border-color:#2f5f9e;color:#fff}
+.xchip.on span{color:#cfe0f5}
+.xchip .ok{color:#2f9e5a}
+.xchip.on .ok{color:#b8f0cc}
+.xchip:focus-visible,.xnav:focus-visible,.xbtns .tb:focus-visible,.xclues button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.xtop{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.xseg{display:flex;background:#d4e1f1;border-radius:999px;padding:4px}
+.xseg button{min-height:42px;padding:6px 20px;border:0;border-radius:999px;background:none;font:600 15px Fredoka,sans-serif;color:#1d3f70;cursor:pointer}
+.xseg button.on{background:#2f5f9e;color:#fff}
+.xseg button:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.xmode{margin:0;font-size:15px;color:#3a5070}
+.xchip .ok{color:#2f9e5a;font-size:12px}
+.qwrap{width:min(820px,100%);margin:0 auto;padding:14px max(2vw,12px) 32px;display:flex;flex-direction:column;gap:14px}
+.qcard{background:#fffaf2;border-radius:20px;padding:20px clamp(16px,3vw,32px) 24px;box-shadow:0 10px 30px rgba(80,40,20,.15);border-top:10px solid #7a4a2a}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#6a4a3a;font-weight:500}
+.qsc b{font-size:20px;color:#7a4a2a}
+.qdots{display:flex;gap:8px;list-style:none;margin:0;padding:0}
+.qdots li{width:16px;height:16px;border-radius:50%;background:#eadbc8;border:2px solid #d9c3a8}
+.qdots li.cur{border-color:#7a4a2a;background:#fff}
+.qdots li.right{background:#2f9e5a;border-color:#2f9e5a}.qdots li.hinted{background:#f5c451;border-color:#e0a83a}.qdots li.wrong{background:#d63a35;border-color:#d63a35}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.qcard h3{font:600 clamp(22px,3.4vw,28px)/1.3 Fredoka,sans-serif;color:#2a1a10;margin:16px 0 16px;text-wrap:balance}
+.qans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.qa{display:flex;align-items:center;gap:12px;text-align:left;min-height:60px;padding:10px 14px;border-radius:14px;border:3px solid #e6d3bd;background:#fff;font:500 17px/1.3 Fredoka,sans-serif;color:#2a1a10;cursor:pointer;transition:transform .1s,border-color .15s}
+.qa b{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#7a4a2a;color:#fff;font-size:15px}
+.qa:hover:not(:disabled){border-color:#7a4a2a;transform:translateY(-2px)}
+.qa:disabled{cursor:default}
+.qa.gone{opacity:.3;text-decoration:line-through}
+.qa.right{border-color:#2f9e5a;background:#e7f6ec}.qa.right b{background:#2f9e5a}
+.qa.wrong{border-color:#d63a35;background:#fdeaea}.qa.wrong b{background:#d63a35}
+.qa:focus-visible,.tb:focus-visible,.cbtn:focus-visible{outline:3px solid #2f6ad0;outline-offset:2px}
+.qtools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.qtools .tb,.qendbtns .tb{min-height:44px;padding:6px 18px;border-radius:12px;border:2px solid #e6d3bd;background:#fff;font:600 15px Fredoka,sans-serif;color:#5a3020;cursor:pointer}
+.qtools .tb:disabled{opacity:.45;cursor:default}
+.qhinttext{margin:0;flex:1;min-width:200px;color:#7a5a10}
+.qfb{margin-top:6px}
+.verdict{font-size:20px;font-weight:600;margin:12px 0 8px}.verdict.ok{color:#1f7a4c}.verdict.no{color:#b02a25}
+.fact{background:#fff4d6;border-radius:14px;padding:12px 16px;color:#4a3410;margin-bottom:14px;line-height:1.5}
+.cbtn{min-height:48px;padding:8px 26px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 17px Fredoka,sans-serif;cursor:pointer}
+.qend{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.qend h3{font:700 40px/1.1 'Mountains of Christmas',cursive;color:#7a4a2a;margin:4px 0}
+.qend p{margin:0;font-size:17px}.qend .nb{color:#1f7a4c;font-weight:600}
+.qendbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.wstars{display:flex;justify-content:center;gap:6px;margin:0}
+.wstars svg{width:50px;height:50px;fill:#eadbc8}.wstars svg.on{fill:#f5c451}
+@media(max-width:600px){.qans{grid-template-columns:minmax(0,1fr)}}

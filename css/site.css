@@ -1,0 +1,77 @@
+
+/* VOICE: warm, festive storybook night for the whole family
+   IDEA: a classic paper advent calendar where every door is a building in Santa's village
+   PICTURE: snowy North Pole village at night, 25 scattered buildings, aurora, falling snow
+   COLOUR and TYPE: midnight sky, snow white, Christmas red, gold accent; Mountains of Christmas + Fredoka
+   LAYOUT: countdown header with Santa trackers at right, full-width village below, builder preview footer */
+:root{color-scheme:dark;--sky:#081428;--ink:#f4f7fb;--gold:#f5c451;--red:#d63a35;--soft:#b9c8e0}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--sky);color:var(--ink);font:16px/1.5 Fredoka,system-ui,sans-serif;overflow-x:clip}
+header{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding:22px max(4vw,16px) 6px;max-width:1400px;margin:0 auto}
+.site{font:700 26px/1 'Mountains of Christmas',cursive;color:var(--gold);margin:0 0 6px}
+h1{font:700 clamp(36px,5vw,52px)/1.05 'Mountains of Christmas',cursive;margin:0 0 14px;text-wrap:balance}
+.clock{display:flex;gap:10px;flex-wrap:wrap}
+.unit{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:8px 4px 6px;width:84px;text-align:center}
+.unit b{display:block;font:600 34px/1.05 Fredoka,sans-serif;font-variant-numeric:tabular-nums}
+.unit span{font-size:13px;color:var(--soft)}
+.merry{font-size:20px;margin:0;color:var(--gold)}
+.track{display:flex;flex-direction:column;gap:10px;min-width:250px}
+.track p{margin:0;font-size:14px;color:var(--soft);text-align:center}
+.btn{display:flex;align-items:center;gap:10px;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;font:600 16px Fredoka,sans-serif;text-decoration:none;color:#fff;background:var(--red);border:2px solid rgba(255,255,255,.28);transition:transform .15s,box-shadow .2s;cursor:pointer}
+.btn.g{background:#1f7a4c}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.eve .track .btn{animation:glow 1.6s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 24px 6px rgba(245,196,81,.75)}}
+.hint{position:relative;z-index:2;text-align:center;margin:10px auto 0;padding:0 16px;color:var(--gold);font-weight:500;font-size:18px;text-wrap:balance}
+#scene{display:block;width:100%;height:auto}
+#scene text{font-family:Fredoka,sans-serif}
+.bld{outline:none}.bld.avail{cursor:pointer}
+.bld .in{transition:transform .2s,filter .2s;transform-box:fill-box;transform-origin:bottom}
+.bld.avail:hover .in,.bld.avail:focus-visible .in{transform:translateY(-6px) scale(1.04);filter:drop-shadow(0 0 8px #ffd36b) drop-shadow(0 0 18px rgba(255,211,107,.8)) brightness(1.08)}
+.bld.locked:focus-visible .in{filter:saturate(.3) brightness(.72) drop-shadow(0 0 6px #fff)}
+.blink{animation:tw 1.2s steps(2) infinite}
+.steam{animation:steam 3s ease-in-out infinite}@keyframes steam{0%,100%{opacity:0}50%{opacity:.6}}
+#tip{position:absolute;z-index:5;pointer-events:none;transform:translate(-50%,-100%) translateY(6px);opacity:0;transition:opacity .15s,transform .15s;background:#fffaf0;color:#2a1a10;border:3px solid var(--gold);border-radius:14px;padding:6px 14px;text-align:center;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#tip.on{opacity:1;transform:translate(-50%,-100%)}
+#tip b{display:block;font-size:17px;color:#a3201c}#tip span{font-size:14px;color:#1f6a43}
+.card .kick{font-weight:600;color:#7a5a40;margin:0 0 4px;font-size:15px}
+.bld.locked .in{filter:saturate(.3) brightness(.72)}
+.halo{animation:pulse 2.2s ease-in-out infinite}
+.tstar{pointer-events:none}
+.tbob{animation:tbob .9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes tbob{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+.findtoday{white-space:nowrap;position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:5;min-height:48px;padding:10px 22px;border-radius:999px;border:3px solid #fff;background:#d63a35;color:#fff;font:600 17px Fredoka,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35);cursor:pointer;animation:glow 1.6s ease-in-out infinite}
+.findtoday[hidden]{display:none}
+.findtoday:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@keyframes pulse{50%{opacity:.35}}
+.spark{animation:tw 1.5s ease-in-out infinite}
+@keyframes tw{50%{opacity:.1}}
+.aurora path{animation:au 8s ease-in-out infinite alternate}
+.aurora path:nth-child(2){animation-delay:-3s}.aurora path:nth-child(3){animation-delay:-6s}
+@keyframes au{from{opacity:.25}to{opacity:.75}}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.modal{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:16px;background:rgba(4,10,22,.7)}
+.modal.on{display:grid}
+.card{position:relative;width:min(440px,100%);background:#fffaf0;color:#2a1a10;border-radius:22px;padding:28px 26px 24px;text-align:center;border:6px solid var(--red);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.card.lock{border-color:#5b6b85}
+.card h2{font:700 36px/1.05 'Mountains of Christmas',cursive;margin:0 0 8px;color:#a3201c;text-wrap:balance}
+.card.lock h2{color:#2f3f5a}
+.card .act{font-weight:600;font-size:18px;margin:0 0 6px;color:#1f6a43}
+.card p{margin:0 0 12px}
+.card .wip{font-size:14px;color:#7a5a40;background:#f6ead2;border-radius:10px;padding:8px 10px}
+.card .btn{margin:6px auto 0;display:inline-flex}
+.shop{color-scheme:light;position:fixed;inset:0;z-index:20;display:none;flex-direction:column;background:var(--paper,#f7efe2);color:#2a1a10;overflow:auto}
+.shop.on{display:flex}
+.shead{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;padding:12px max(3vw,14px);background:var(--shop,#b8262b);color:#fff;border-bottom:5px solid var(--gold)}
+.shead .sk{margin:0;font-size:14px;opacity:.85}.shead h2{margin:0;font:700 34px/1 'Mountains of Christmas',cursive}
+.btn.back{background:#fff;color:var(--shop,#a3201c);border-color:#fff}
+footer{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:center;padding:18px 16px 26px;color:var(--soft);font-size:14px;background:#eef4fb;color:#3c4f6c}
+footer label{font-weight:600}
+select,footer button{font:500 16px Fredoka,sans-serif;min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid #b8c8de;background:#fff;color:#1d2d48}
+footer button{cursor:pointer}
+footer small{flex-basis:100%;text-align:center;font-size:13px}
+@media(max-width:600px){.shead{flex-wrap:nowrap;padding:10px 12px}.shead h2{font-size:28px}.shead .sk{font-size:13px}.btn.back{min-height:44px;padding:8px 14px;font-size:14px;white-space:nowrap}header{padding-top:16px}.track{min-width:0;width:100%}.unit{width:calc(25% - 8px)}.unit b{font-size:28px}.hint{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#snow{display:none}}
