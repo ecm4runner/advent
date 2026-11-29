@@ -43,14 +43,12 @@
 <button type="button" class="findtoday" id="findToday" hidden>★ Find today's door</button>
 <svg id="scene" role="group" aria-label="North Pole village. Each building is an advent calendar door."></svg>
 <p class="visits" id="visits" hidden></p>
-<!--
 <footer>
   <label for="prev">Builder preview:</label>
   <select id="prev"></select>
   <button id="reset" type="button">Reset opened doors</button>
   <small>Preview is only for testing while we build. It pretends it's a different date so you can see how the village changes.</small>
 </footer>
--->
 <div class="modal" id="modal" aria-hidden="true"><div class="card" role="dialog" aria-modal="true" aria-labelledby="mt" id="card"></div></div>
 <div id="tip" role="tooltip"></div>
 <canvas id="snow" aria-hidden="true"></canvas>
@@ -59,6 +57,6 @@
 <script src="js/village.js"></script>
 <script>/* visitor counter line under the village (needs "Allow adding visitor counts" turned on in GoatCounter settings) */
 (function(){if(!/(^|\.)github\.io$/.test(location.hostname))return;
-fetch('https://ecm4runner.goatcounter.com/counter/TOTAL.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var n=j&&(j.count||j.count_unique);if(!n)return;var el=document.getElementById('visits');el.textContent='\uD83C\uDF84 '+n+' visits to the village so far';el.hidden=false}).catch(function(){})})();</script>
+fetch('https://ecm4runner.goatcounter.com/counter/TOTAL.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var n=j&&(j.count||j.count_unique);if(!n)return;var el=document.getElementById('visits');el.textContent='\uD83C\uDF84 '+n+(n==='1'||n===1?' visit':' visits')+' to the village so far';el.hidden=false}).catch(function(){})})();</script>
 </body>
 </html>
