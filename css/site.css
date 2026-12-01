@@ -74,7 +74,7 @@ select,footer button{font:500 16px Fredoka,sans-serif;min-height:44px;padding:6p
 footer button{cursor:pointer}
 footer small{flex-basis:100%;text-align:center;font-size:13px}
 @media(max-width:600px){.shead{flex-wrap:nowrap;padding:10px 12px}.shead h2{font-size:28px}.shead .sk{font-size:13px}.btn.back{min-height:44px;padding:8px 14px;font-size:14px;white-space:nowrap}header{padding-top:16px}.track{min-width:0;width:100%}.unit{width:calc(25% - 8px)}.unit b{font-size:28px}.hint{font-size:16px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#snow{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .visits{position:relative;z-index:2;text-align:center;margin:6px auto 14px;color:#cfe0f5;font-size:15px;opacity:.85}
 .myelf{position:fixed;left:max(12px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));z-index:5;min-height:48px;padding:8px 16px;border-radius:999px;border:3px solid #fff;background:#2f9e5a;color:#fff;font:600 16px Fredoka,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);cursor:pointer}

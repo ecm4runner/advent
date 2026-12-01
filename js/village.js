@@ -436,15 +436,19 @@ function snowfall(){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle='rgba(255,
   for(const f of flakes){f.y+=f.v;f.w+=.01;f.x+=Math.sin(f.w)*.4;if(f.y>cv.height+5){f.y=-5;f.x=Math.random()*cv.width}cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fill()}
   if(!document.querySelector('.shop.on'))for(const f of userFlakes){if(!f.img.complete||!f.img.naturalWidth)continue;f.y+=f.v;f.w+=.008;f.x+=Math.sin(f.w)*.5;f.a+=f.va;
     if(f.y>cv.height+f.s){f.y=-f.s-Math.random()*cv.height*.5;f.x=Math.random()*cv.width}
-    cx.save();cx.globalAlpha=.92;cx.translate(f.x,f.y);cx.rotate(f.a);cx.drawImage(f.img,-f.s/2,-f.s/2,f.s,f.s);cx.restore()}
+    drawFlake(f)}
   requestAnimationFrame(snowfall)}
 /* the visitor's own paper snowflakes (from the Day 1 Snowflake Cutting) drift down over the village */
 let userFlakes=[];
+function drawFlake(f){cx.save();cx.shadowColor='rgba(30,70,140,.75)';cx.shadowBlur=8;cx.translate(f.x,f.y);cx.rotate(f.a);cx.drawImage(f.img,-f.s/2,-f.s/2,f.s,f.s);cx.restore()}
+const stillSnow=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function loadUserFlakes(){const list=ls.get('npav-snowflakes',[])||[];
   userFlakes=list.filter(x=>x&&x.fall!==false&&x.cuts&&x.cuts.length).slice(0,8).map((x,i)=>{const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(flakeSVG(x.cuts,{color:'#ffffff'}));
-    const s=46+Math.random()*30;return{img,s,x:Math.random()*innerWidth,y:-s-Math.random()*innerHeight,v:.35+Math.random()*.3,w:Math.random()*6.28,a:Math.random()*6.28,va:(Math.random()-.5)*.006}})}
+    const s=56+Math.random()*34;if(stillSnow)img.onload=()=>drawFlake(userFlakes[i]||{img,s,x:0,y:0,a:0});
+    return{img,s,x:s/2+Math.random()*(innerWidth-s),y:s/2+Math.random()*(innerHeight*.85),v:.55+Math.random()*.4,w:Math.random()*6.28,a:Math.random()*6.28,va:(Math.random()-.5)*.008}})}
 loadUserFlakes();
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){sizeSnow();addEventListener('resize',sizeSnow);snowfall()}
+if(!stillSnow){sizeSnow();addEventListener('resize',sizeSnow);snowfall()}
+else{cv.width=innerWidth;cv.height=innerHeight} /* reduce-motion: paper snowflakes are drawn once and stay still */
 /* "My elf" button: opens the wardrobe (making an elf is required before the doors open) */
 $('myElf').addEventListener('click',()=>{if(elfReady())window.NPAV.openShop('dressup');else welcome()});
 if(!elfReady())setTimeout(welcome,600);
