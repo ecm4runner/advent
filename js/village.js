@@ -1,7 +1,7 @@
 
 {
 const B=[
-["Elf Tailor Shop","Elf Dress-Up","Dress your elf! New outfits and accessories arrive every day."],
+["Elf Tailor Shop","Snowflake Cutting","The tailors lend you their scissors! Fold, snip and unfold your own paper snowflakes, then watch them fall over the village."],
 ["Cookie Bakery","Recipe Box","A new holiday recipe card every day, ready to print and bake together."],
 ["Toy Workshop","Coloring Book","A new page to color every day. Finished pages stay saved, so you can flip back and recolor any time."],
 ["Reindeer Barn","Memory Match","Flip the cards and find all the reindeer pairs."],
@@ -244,7 +244,7 @@ ${mtn(11,230,'#16294a',W/6)}${mtn(23,150,'#21406c',W/8)}
 <path d="M0 ${S+22}Q${W*.25} ${S-6} ${W*.5} ${S+14}T${W} ${S+8}V${H}H0Z" fill="url(#field)"/>${far}
 <ellipse cx="${sx}" cy="${sy+18}" rx="${W>1000?310:W*.46}" ry="70" fill="#d6e2f0"/><ellipse cx="${sx}" cy="${sy+8}" rx="${W>1000?290:W*.44}" ry="62" fill="#f8fbfe"/>
 ${drifts}${objs.map(o=>o[1]).join('')}<g id="velf" pointer-events="none"></g>${today>=1&&today<=25&&!opened.has(today)&&POS[today]?todayStar(POS[today].bx,POS[today].top-40):''}`;
-  placeElf();watchToday();
+  placeElf();watchToday();hint();
 }
 
 /* ---------- the village elf ---------- */
@@ -254,7 +254,7 @@ const elfH=y=>(SCN.key==='d'?165:150)*(.7+.4*Math.max(0,Math.min(1,(y-SCN.S)/(SC
 function placeElf(){
   const g=$('velf'),E=window.NPAV_ELF;if(!g||!E)return;
   const p=POS[elfAt]||POS[0];EX=p.x;EY=p.y;
-  const st=E.load(),made=E.made(),t=Math.max(1,dayOf(now())),label=made?(st.name||''):(dayOf(now())>=1?'Dress me up!':'');
+  const st=E.load(),made=E.made(),t=Math.max(1,dayOf(now())),label=E.ready()?(st.name||''):'Make me!';
   g.innerHTML=`<g class="vbody"><svg class="vsvg" viewBox="56 0 288 545" overflow="visible">${E.inner(st,t,{bg:false,name:false})}</svg></g>${label?`<text class="vname" text-anchor="middle" font-size="${SCN.key==='d'?18:21}" font-weight="600" fill="#1f5a3a" stroke="#fff" stroke-width="5" paint-order="stroke">${esc(label)}</text>`:''}`;
   poseElf(EX,EY,1,0,0);
 }
@@ -288,8 +288,9 @@ function watchToday(){const btn=$('findToday');if(!btn)return;if(todayObs){today
 $('findToday').addEventListener('click',()=>{const el=document.querySelector('.bld.fresh');if(el)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})});
 function hint(){
   const n=now(),t=dayOf(n),Y=seasonYear(n);let h;
-  if(t===0){const days=Math.ceil((new Date(Y,11,1)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);h=days===1?'The village doors open tomorrow, December 1st! Look around, but no peeking.':`The village doors open December 1st, ${days} sleeps away. Look around, but no peeking!`}
-  else if(t<25)h="Find today's glowing building to open it!";
+  if(!elfReady())h='Start here: make your elf to unlock the village!';
+  else if(t===0){const days=Math.ceil((new Date(Y,11,1)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);h=days===1?'The village doors open tomorrow, December 1st! Look around, but no peeking.':`The village doors open December 1st, ${days} sleeps away. Look around, but no peeking!`}
+  else if(t<25)h=opened.has(t)?`Come back tomorrow, when the ${B[t][0]} opens!`:"Find today's glowing building to open it!";
   else if(t===25)h="Merry Christmas! Santa's House is open.";
   else h=n.getMonth()===0?'Happy New Year! Every door stays open through January 6th.':'Every door is open through January 6th. Thanks for visiting the village!';
   $('hint').textContent=h;
@@ -324,6 +325,7 @@ const modal=$('modal'),card=$('card');let lastFocus=null;
 function openDoor(d){
   tip.classList.remove('on');
   const n=now(),t=dayOf(n),[name,act,desc]=B[d-1];lastFocus=document.activeElement;
+  if(t>=d&&!elfReady()){welcome();return}
   if(t>=d&&SHOPS[d]){opened.add(d);save();loadShop(SHOPS[d]).then(m=>m.open()).catch(()=>{});return}
   if(t>=d){
     opened.add(d);save();card.className='card';
@@ -335,6 +337,21 @@ function openDoor(d){
   }
   modal.classList.add('on');modal.setAttribute('aria-hidden','false');$('close').focus();
 }
+/* ---------- making an elf comes first ---------- */
+const elfReady=()=>!!(window.NPAV_ELF&&window.NPAV_ELF.ready());
+function welcome(){
+  tip.classList.remove('on');if(!lastFocus)lastFocus=document.activeElement;const t=dayOf(now());
+  card.className='card welcome';
+  card.innerHTML=`<p class="kick">Welcome to the North Pole!</p><h2 id="mt">First, make your elf</h2><p>Every visitor to the village gets their very own elf helper. Your elf walks you to each building, rides along in the games, and even gets mentioned in a letter from Santa.</p><p>${t>=1?'Make your elf and the village doors will open!':'Get your elf ready now. The village doors open December 1st!'}</p><button class="btn" type="button" id="mkelf">Make my elf</button> <button class="btn ghost" type="button" id="close">Just look around</button>`;
+  modal.classList.add('on');modal.setAttribute('aria-hidden','false');$('mkelf').focus();
+  $('mkelf').onclick=()=>{modal.classList.remove('on');modal.setAttribute('aria-hidden','true');window.NPAV.openShop('dressup')};
+}
+function elfWelcome(name){ /* called by the wardrobe when the elf is finished for the first time */
+  draw();lastFocus=document.activeElement;const t=dayOf(now());
+  card.className='card welcome';
+  card.innerHTML=`<p class="kick">Hooray!</p><h2 id="mt">Welcome, ${esc(name)}!</h2><p>${t>=1?`Your elf is ready, and the village doors are open. Look for today's building with the gold star${t>1?', and any earlier days you missed are open too':''}.`:'Your elf is ready! The village doors open December 1st.'}</p><p class="small">Tap <b>My elf</b> any time to change outfits. New clothes arrive every day!</p><button class="btn" type="button" id="close">Let's go!</button>`;
+  modal.classList.add('on');modal.setAttribute('aria-hidden','false');$('close').focus();
+}
 function closeDoor(){modal.classList.remove('on');modal.setAttribute('aria-hidden','true');draw();if(lastFocus&&lastFocus.focus)lastFocus.focus()}
 scene.addEventListener('click',e=>{const g=e.target.closest('.bld');if(g)go(+g.dataset.day)});
 scene.addEventListener('keydown',e=>{const g=e.target.closest('.bld');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(+g.dataset.day)}});
@@ -343,7 +360,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('on
 
 
 /* ---------- shared core for the shops ---------- */
-const SHOPS={1:'dressup',2:'recipes',3:'coloring',4:'memory',5:'catch',6:'crossword',7:'stack',8:'wordsearch',9:'tiles',10:'trivia',11:'sled',12:'snowman',13:'match3',14:'train',15:'jigsaw',16:'wordguess',17:'gingerbread',18:'bells',19:'stories',20:'snowball',21:'lights',22:'bowling',23:'flying',24:'packsleigh',25:'santa'};
+const SHOPS={1:'snowflakes',2:'recipes',3:'coloring',4:'memory',5:'catch',6:'crossword',7:'stack',8:'wordsearch',9:'tiles',10:'trivia',11:'sled',12:'snowman',13:'match3',14:'train',15:'jigsaw',16:'wordguess',17:'gingerbread',18:'bells',19:'stories',20:'snowball',21:'lights',22:'bowling',23:'flying',24:'packsleigh',25:'santa'};
 const loaded={};
 function loadShop(name){
   if(loaded[name])return loaded[name];
@@ -367,6 +384,14 @@ addEventListener('keydown',e=>{const o=document.querySelector('.shop.on');if(e.k
 /* printing: inside Claude a page can't open the printer, so we save a PDF; on a normal website we open the print dialog */
 let jsPDFp=null;
 const loadPDF=()=>jsPDFp||(jsPDFp=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=()=>ok(window.jspdf.jsPDF);s.onerror=()=>{jsPDFp=null;no()};document.head.appendChild(s)}));
+/* paper snowflake: cuts are SVG path strings drawn on one folded 30-degree wedge; mirrored and repeated 6 times */
+const FR=200,fp=a=>{const r=a*Math.PI/180;return[(FR*Math.sin(r)).toFixed(2),(-FR*Math.cos(r)).toFixed(2)]};
+const WEDGE=(()=>{const a=fp(-.6),b=fp(30.6);return`M0 0L${a[0]} ${a[1]}A${FR} ${FR} 0 0 1 ${b[0]} ${b[1]}Z`})();
+let flakeN=0;
+function flakeSVG(cuts,o={}){const id='fk'+(++flakeN)+Math.random().toString(36).slice(2,6),col=o.color||'#ffffff',d=(cuts||[]).join(' ');
+  const copies=[0,1,2,3,4,5].map(k=>`<use href="#${id}w" transform="rotate(${k*60})"/><use href="#${id}w" transform="rotate(${k*60}) scale(-1 1)"/>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-205 -205 410 410"${o.attrs||''}><defs><mask id="${id}m" maskUnits="userSpaceOnUse" x="-205" y="-205" width="410" height="410"><rect x="-205" y="-205" width="410" height="410" fill="#fff"/><path d="${d}" fill="#000"/></mask>`+
+   `<g id="${id}w"><path d="${WEDGE}" fill="${col}"${o.stroke?` stroke="${o.stroke}" stroke-width="1.5"`:''} mask="url(#${id}m)"/></g></defs>${copies}</svg>`}
 const toPNG=(svgStr,w,h)=>new Promise((ok,no)=>{const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(img,0,0,w,h);ok(c.toDataURL('image/png'))};img.onerror=no;img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svgStr)});
 let dlP=null;const getDL=()=>dlP||(dlP=(window.claude&&window.claude.use)?window.claude.use('downloads').catch(()=>null):Promise.resolve(null));
 function browserPrint(title,bodyHTML,css){
@@ -382,7 +407,7 @@ async function printOrSave({title,filename,makePDF,html,css,msg}){
   const ok=await browserPrint(title,html,css);msg.textContent=ok?'':'Printing is not available here.';
 }
 const ls={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-window.NPAV={$,esc,now,dayOf,seasonYear,buildingArt,buildingName:i=>B[i][0],shops:{},shopShell,showShop,closeShop,toPNG,printOrSave,getDL,ls,openShop:n=>loadShop(n).then(m=>m.open())};
+window.NPAV={$,esc,now,dayOf,seasonYear,buildingArt,buildingName:i=>B[i][0],shops:{},shopShell,showShop,closeShop,toPNG,printOrSave,getDL,ls,openShop:n=>loadShop(n).then(m=>m.open()),elfWelcome,refreshFlakes:()=>loadUserFlakes(),flakeSVG};
 /* Builder preview (testing only). Safe to remove: if the <footer> is gone, this whole block is skipped. */
 /* On the live site (github.io) the preview footer removes itself, so the same index.html works for testing and for the web.
    Secret switch for testing on the live site: https://ecm4runner.github.io/advent/?preview */
@@ -403,7 +428,19 @@ const cv=$('snow'),cx=cv.getContext('2d');let flakes=[];
 function sizeSnow(){cv.width=innerWidth;cv.height=innerHeight;const n=Math.min(160,Math.round(innerWidth*innerHeight/9000));flakes=Array.from({length:n},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*2.4+.8,v:Math.random()*.7+.35,w:Math.random()*6.28}))}
 function snowfall(){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle='rgba(255,255,255,.85)';
   for(const f of flakes){f.y+=f.v;f.w+=.01;f.x+=Math.sin(f.w)*.4;if(f.y>cv.height+5){f.y=-5;f.x=Math.random()*cv.width}cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fill()}
+  if(!document.querySelector('.shop.on'))for(const f of userFlakes){if(!f.img.complete||!f.img.naturalWidth)continue;f.y+=f.v;f.w+=.008;f.x+=Math.sin(f.w)*.5;f.a+=f.va;
+    if(f.y>cv.height+f.s){f.y=-f.s-Math.random()*cv.height*.5;f.x=Math.random()*cv.width}
+    cx.save();cx.globalAlpha=.92;cx.translate(f.x,f.y);cx.rotate(f.a);cx.drawImage(f.img,-f.s/2,-f.s/2,f.s,f.s);cx.restore()}
   requestAnimationFrame(snowfall)}
+/* the visitor's own paper snowflakes (from the Day 1 Snowflake Cutting) drift down over the village */
+let userFlakes=[];
+function loadUserFlakes(){const list=ls.get('npav-snowflakes',[])||[];
+  userFlakes=list.filter(x=>x&&x.fall!==false&&x.cuts&&x.cuts.length).slice(0,8).map((x,i)=>{const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(flakeSVG(x.cuts,{color:'#ffffff'}));
+    const s=46+Math.random()*30;return{img,s,x:Math.random()*innerWidth,y:-s-Math.random()*innerHeight,v:.35+Math.random()*.3,w:Math.random()*6.28,a:Math.random()*6.28,va:(Math.random()-.5)*.006}})}
+loadUserFlakes();
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){sizeSnow();addEventListener('resize',sizeSnow);snowfall()}
+/* "My elf" button: opens the wardrobe (making an elf is required before the doors open) */
+$('myElf').addEventListener('click',()=>{if(elfReady())window.NPAV.openShop('dressup');else welcome()});
+if(!elfReady())setTimeout(welcome,600);
 
 }

@@ -85,5 +85,7 @@ function elfInner(st,t,o){
 function svg(st,o={}){const t=o.t==null?25:o.t;return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${o.viewBox||'0 0 400 600'}"${o.big?' width="800" height="1200"':''} role="img" aria-label="Your elf">${elfInner(st,t,o)}</svg>`}
 const load=()=>{try{return Object.assign({},DEF,JSON.parse(localStorage.getItem('npav-elf'))||{})}catch(e){return Object.assign({},DEF)}};
 const made=()=>{try{return localStorage.getItem('npav-elf')!==null}catch(e){return false}};
-window.NPAV_ELF={SKIN,HAIRC,CLOTH,OL,HAIR,HATS,TOPS,BOTTOMS,SHOES,EXTRAS,BGS,LIST,DEF,get,has,shade,svg,inner:elfInner,load,made};
+/* 'ready' = the visitor finished making their elf (pressed Done, or older saves that already have a name) */
+const ready=()=>{if(!made())return false;const st=load();return !!(st.done||(st.name||'').trim())};
+window.NPAV_ELF={SKIN,HAIRC,CLOTH,OL,HAIR,HATS,TOPS,BOTTOMS,SHOES,EXTRAS,BGS,LIST,DEF,get,has,shade,svg,inner:elfInner,load,made,ready};
 })();

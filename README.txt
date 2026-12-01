@@ -22,12 +22,17 @@ Opening times:
   Dec 26 - Jan 6    every building stays open to replay
   Jan 7 onward      closed until next December; countdown switches to next Christmas
 
-Your elf (made on Day 1) walks around the village to each building you click.
+Making an elf comes first: until a visitor makes and names their elf, a welcome card asks
+them to, and the doors stay shut (works the same whether they first visit on Dec 1 or Dec 15).
+The green "My elf" button (bottom left) reopens the Elf Wardrobe any time; new clothes arrive daily.
+Your elf walks around the village to each building you click.
+After today's door is opened, the message under the countdown says which building opens tomorrow.
 Your snowman (built on Day 12) stands on the Snowman Factory roof.
 
 Day  Building                Activity                   Notes
 ---  ----------------------  -------------------------  ----------------------------------------
- 1   Elf Tailor Shop         Elf Dress-Up               make and name your elf; new clothes unlock daily
+ 1   Elf Tailor Shop         Snowflake Cutting          fold, cut and unfold paper snowflakes; saved ones
+                                                        fall over the village; print
  2   Cookie Bakery           Recipe Box                 a new recipe each day (data/recipes.json)
  3   Toy Workshop            Coloring Book              tap-to-fill + brush; a new page each day; print colored or blank
  4   Reindeer Barn           Memory Match               Easy/Medium/Hard, 1 or 2 players
@@ -101,6 +106,7 @@ GOING LIVE / THE LIVE SITE
 
   - Builder preview footer: removes itself automatically on github.io, so the same index.html
     works for testing on your computer and on the live site. (Commenting it out also works.)
+    To use it on the live site (e.g. on the iPad): https://ecm4runner.github.io/advent/?preview
   - Visitor counter: GoatCounter (no cookies, no personal data). Dashboard at
     https://ecm4runner.goatcounter.com . Only counts visits on the live site, not testing.
     The "visits to the village" line under the village needs this GoatCounter setting ON:

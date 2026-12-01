@@ -1,4 +1,4 @@
-/* ===== Elf Dress-Up (Elf Tailor Shop, Day 3 hub) ===== */
+/* ===== Make Your Elf / Elf Wardrobe (opened from the 'My elf' button; making an elf unlocks the village) ===== */
 (()=>{
 const N=window.NPAV,{$,esc,now,dayOf,ls}=N;
 const E=window.NPAV_ELF,{SKIN,HAIRC,CLOTH,OL,HAIR,HATS,TOPS,BOTTOMS,SHOES,EXTRAS,BGS,LIST,DEF,get}=E;
@@ -14,11 +14,12 @@ function thumb(c,it){
   const col=c==='extra'?null:CLOTH[S[c+'c']]||CLOTH[0];
   return `<svg viewBox="${c==='extra'?TVB[it[0]]:VB[c]}">${c==='extra'?it[4]():it[3](col)}</svg>`;
 }
-const shell=N.shopShell('dressup','Elf Tailor Shop','Elf Dress-Up','dress');
+const shell=N.shopShell('dressup','Elf Wardrobe','Make Your Elf','dress');
 shell.querySelector('.sbody').innerHTML=`<div class="dwrap">
   <div class="dstage"><div class="dframe" id="dstage"></div>
     <label class="dname">Your elf's name<input id="dname" maxlength="18" placeholder="Jingles McSparkle" autocomplete="off"></label>
-    <div class="drow"><button type="button" class="tb" id="drand">Surprise me!</button><button type="button" class="tb pr" id="dsave">Save picture</button></div><p class="msg" id="dmsg" aria-live="polite"></p></div>
+    <div class="drow"><button type="button" class="tb" id="drand">Surprise me!</button><button type="button" class="tb pr" id="dsave">Save picture</button></div>
+    <button type="button" class="ddone" id="ddone">✔ My elf is ready!</button><p class="msg" id="dmsg" aria-live="polite"></p></div>
   <div class="dpanel"><div class="dtabs" role="tablist" id="dtabs"></div><div id="dopts"></div><p class="note">New clothes arrive in the shop every day until Christmas!</p></div>
 </div>`;
 function save(){ls.set('npav-elf',S)}
@@ -49,10 +50,13 @@ $('dname').addEventListener('input',e=>{S.name=e.target.value.slice(0,18);save()
 $('drand').addEventListener('click',()=>{const pick=a=>a[Math.floor(Math.random()*a.length)],av=L=>L.filter(it=>it[2]<=today());
   Object.assign(S,{skin:Math.floor(Math.random()*SKIN.length),hair:pick(Object.keys(HAIR)),hairc:Math.floor(Math.random()*HAIRC.length),hat:pick(av(HATS))[0],top:pick(av(TOPS))[0],bottom:pick(av(BOTTOMS))[0],shoes:pick(av(SHOES))[0],bg:pick(av(BGS))[0],
     hatc:Math.floor(Math.random()*CLOTH.length),topc:Math.floor(Math.random()*CLOTH.length),bottomc:Math.floor(Math.random()*CLOTH.length),shoesc:Math.floor(Math.random()*CLOTH.length),extra:av(EXTRAS).filter(()=>Math.random()<.3).map(e=>e[0])});save();render()});
+$('ddone').addEventListener('click',()=>{
+  const nm=(S.name||'').trim();if(!nm){$('dmsg').textContent='Give your elf a name first!';const i=$('dname');i.focus();i.classList.remove('need');void i.offsetWidth;i.classList.add('need');return}
+  const first=!E.ready()||!S.done;S.done=true;save();N.closeShop(shell);if(first&&N.elfWelcome)N.elfWelcome(nm)});
 $('dsave').addEventListener('click',async()=>{const msg=$('dmsg');msg.textContent='Snapping a picture…';
   try{const png=await N.toPNG(elfSVG(S,true),800,1200),fname=(S.name||'my-elf').replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'.png',dl=await N.getDL();
     if(dl){const bin=atob(png.split(',')[1]),buf=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)buf[i]=bin.charCodeAt(i);await dl.save({filename:fname,data:buf});msg.textContent='Saved!'}
     else{const a=document.createElement('a');a.href=png;a.download=fname;document.body.appendChild(a);a.click();a.remove();msg.textContent='Saved!'}}
   catch(err){msg.textContent=err&&err.code==='declined'?'No problem, nothing was saved.':'Sorry, the picture could not be saved here.'}});
-N.shops.dressup={open(){cat='look';$('dmsg').textContent='';render();N.showShop(shell)}};
+N.shops.dressup={open(){cat='look';$('dmsg').textContent='';$('ddone').textContent=S.done?'✔ Done, back to the village':'✔ My elf is ready!';render();N.showShop(shell)}};
 })();
