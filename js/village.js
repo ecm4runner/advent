@@ -365,8 +365,8 @@ const loaded={};
 function loadShop(name){
   if(loaded[name])return loaded[name];
   return loaded[name]=new Promise((ok,no)=>{
-    const l=document.createElement('link');l.rel='stylesheet';l.href=`css/shops/${name}.css`;document.head.appendChild(l);
-    const s=document.createElement('script');s.src=`js/shops/${name}.js`;s.onload=()=>ok(NPAV.shops[name]);s.onerror=()=>{delete loaded[name];no()};document.head.appendChild(s);
+    const l=document.createElement('link');l.rel='stylesheet';l.href=`css/shops/${name}.css?v=${window.NPAV_V||''}`;document.head.appendChild(l);
+    const s=document.createElement('script');s.src=`js/shops/${name}.js?v=${window.NPAV_V||''}`;s.onload=()=>ok(NPAV.shops[name]);s.onerror=()=>{delete loaded[name];no()};document.head.appendChild(s);
   });
 }
 function shopShell(id,kicker,title,cls){
