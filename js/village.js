@@ -346,6 +346,12 @@ function welcome(){
   modal.classList.add('on');modal.setAttribute('aria-hidden','false');$('mkelf').focus();
   $('mkelf').onclick=()=>{modal.classList.remove('on');modal.setAttribute('aria-hidden','true');window.NPAV.openShop('dressup')};
 }
+function needName(){ /* left the wardrobe without finishing: nudge them back */
+  lastFocus=document.activeElement;card.className='card welcome';
+  card.innerHTML=`<p class="kick">Almost there!</p><h2 id="mt">Your elf needs a name</h2><p>Elves can't start work without a name tag! Give your elf a name and press <b>✔ My elf is ready!</b> to open the village doors.</p><button class="btn" type="button" id="mkelf">Name my elf</button> <button class="btn ghost" type="button" id="close">Later</button>`;
+  modal.classList.add('on');modal.setAttribute('aria-hidden','false');$('mkelf').focus();
+  $('mkelf').onclick=()=>{modal.classList.remove('on');modal.setAttribute('aria-hidden','true');window.NPAV.openShop('dressup').then(()=>{const i=document.getElementById('dname');if(i){i.focus();i.scrollIntoView({block:'center'})}})};
+}
 function elfWelcome(name){ /* called by the wardrobe when the elf is finished for the first time */
   draw();lastFocus=document.activeElement;const t=dayOf(now());
   card.className='card welcome';
@@ -379,7 +385,7 @@ function shopShell(id,kicker,title,cls){
   return el;
 }
 function showShop(el){tip.classList.remove('on');el.classList.add('on');document.body.style.overflow='hidden';el.scrollTop=0;el.querySelector('.back').focus()}
-function closeShop(el){el.classList.remove('on');document.body.style.overflow='';draw()}
+function closeShop(el){el.classList.remove('on');document.body.style.overflow='';draw();if(el.classList.contains('dress')&&!elfReady())setTimeout(needName,60)}
 addEventListener('keydown',e=>{const o=document.querySelector('.shop.on');if(e.key==='Escape'&&o&&!modal.classList.contains('on'))closeShop(o)});
 /* printing: inside Claude a page can't open the printer, so we save a PDF; on a normal website we open the print dialog */
 let jsPDFp=null;
