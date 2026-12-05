@@ -41,7 +41,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();st.className='cstatus';
   if(ACCESS_KEY.startsWith('PASTE')){st.textContent='The message form isn\'t connected yet. Please check back soon!';st.classList.add('bad');return}
   const payload={access_key:ACCESS_KEY,subject:`North Pole Village: ${d.category}`,from_name:'North Pole Advent Village',
     category:d.category,activity:d.activity||'(not given)',message:d.message.trim(),browser:navigator.userAgent,screen:`${screen.width}x${screen.height}`,site_version:window.NPAV_V||'unknown',page:location.href};
-  if(d.email)payload.email=d.email;else payload.replyto='(no reply requested)';
+  if(d.email){payload.email=d.email;payload.replyto=d.email} /* so Gmail's Reply button goes straight to them */
   btn.disabled=true;st.textContent='Sending…';
   try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});
     const j=await r.json().catch(()=>({}));if(!r.ok||j.success===false)throw new Error(j.message||'failed');
