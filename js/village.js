@@ -1,7 +1,7 @@
 
 {
 const B=[
-["Elf Tailor Shop","Snowflake Cutting","The tailors lend you their scissors! Fold, snip and unfold your own paper snowflakes, then watch them fall over the village."],
+["Snowflake Studio","Snowflake Cutting","Fold, snip and unfold your own paper snowflakes, then watch them fall over the village."],
 ["Cookie Bakery","Recipe Box","A new holiday recipe card every day, ready to print and bake together."],
 ["Toy Workshop","Coloring Book","A new page to color every day. Finished pages stay saved, so you can flip back and recolor any time."],
 ["Reindeer Barn","Memory Match","Flip the cards and find all the reindeer pairs."],
@@ -60,9 +60,10 @@ function roofSnow(X,base){const SN=window.NPAV_SNOW;if(!SN||!SN.made())return ''
   return `<svg x="${(X-w/2).toFixed(1)}" y="${(base-h*500/510).toFixed(1)}" width="${w.toFixed(1)}" height="${h}" viewBox="40 40 320 510" overflow="visible">${SN.inner(SN.load(),Math.max(12,dayOf(now())),{bg:false,name:false,gid:'snroof'})}</svg>`}
 /* ---------- the 25 buildings: [footprint width, total height, draw] ---------- */
 const BD=[
-[130,240,()=>{const w=120,h=135,rh=82,pk=-h-rh,btn=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${wc()}" stroke="#f5c451" stroke-width="4"${gl()}/>`+[[-1,-1],[1,-1],[-1,1],[1,1]].map(([a,b])=>`<circle cx="${x+a*r*.3}" cy="${y+b*r*.3}" r="2.6" fill="#5a3a1a"/>`).join('');
- return body(w,h,'#2f7d52')+gable(w,h,rh,'#1b4a30',10)+`<rect x="-14" y="${pk-34}" width="28" height="26" fill="#d63a35"/><path d="M-14 ${pk-28}h28M-14 ${pk-21}h28M-14 ${pk-14}h28" stroke="#a52520" stroke-width="2"/><rect x="-19" y="${pk-40}" width="38" height="7" rx="2" fill="#d9a35c"/><rect x="-19" y="${pk-10}" width="38" height="7" rx="2" fill="#d9a35c"/><path d="M18 ${pk-48}L28 ${pk-4}" stroke="#c8d0da" stroke-width="3"/>`
- +btn(0,-h-rh*.38,13)+btn(-w*.27,-h*.74,16)+btn(w*.27,-h*.74,16)+door(0,w*.3,h*.42)+base(w)}],
+[130,240,()=>{const w=120,h=135,rh=82,pk=-h-rh,flake=(x,y,r,c,sw)=>[0,60,120].map(a=>`<path d="M${x-r} ${y}H${x+r}M${x-r*.55} ${y-r*.22}L${x-r*.8} ${y}L${x-r*.55} ${y+r*.22}M${x+r*.55} ${y-r*.22}L${x+r*.8} ${y}L${x+r*.55} ${y+r*.22}" transform="rotate(${a} ${x} ${y})" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" fill="none"/>`).join(''),
+  win=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${wc()}" stroke="#e8f2ff" stroke-width="4"${gl()}/>`+flake(x,y,r*.62,'#5a86b8',1.8);
+ return body(w,h,'#3f7fb5')+gable(w,h,rh,'#24507a',10)+flake(0,pk-24,22,'#ffffff',4.5)+`<circle cx="0" cy="${pk-24}" r="4" fill="#ffffff"/>`
+ +win(0,-h-rh*.38,13)+win(-w*.27,-h*.74,16)+win(w*.27,-h*.74,16)+door(0,w*.3,h*.42)+base(w)}],
 [160,200,()=>{const w=140,h=100,rh=58,pk=-h-rh;let s=chimney(28,-h-rh*.8,44)+body(w,h,'#e27396')+gable(w,h,rh,'#6b3a22',12,4);
  [-1,1].forEach(d=>{for(let t=.15;t<.9;t+=.18)s+=`<circle cx="${(d*(w/2+12)*(1-t)).toFixed(1)}" cy="${(-h+(pk+h)*t+8).toFixed(1)}" r="5" fill="#fff"/>`});
  s+=`<circle cx="0" cy="${pk-20}" r="23" fill="#d9a35c" stroke="#b07a3a" stroke-width="3"/>`+[[-8,-6],[8,-10],[1,5],[-11,8],[11,6]].map(([a,b])=>`<circle cx="${a}" cy="${pk-20+b}" r="3" fill="#4a2a1c"/>`).join('');

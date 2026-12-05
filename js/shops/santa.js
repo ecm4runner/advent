@@ -45,7 +45,7 @@ function rows(){const best=(k)=>Math.max(...['easy','hard'].map(m=>+ls.get(k+m,0
 function renderBook(){const n=names(),o=opened(),stories=(ls.get('npav-stories-mine',[])||[]).length,carols=Object.keys(ls.get('npav-bells-played',{})||{}).length,r=rows();
   const elf=safe(()=>E.made()?E.svg(E.load(),{bg:false,name:false}):'');const snow=safe(()=>SN.made()?SN.svg(SN.load(),{bg:false,name:false,gid:'xsm'}):'');
   $('xbook').innerHTML=`<div class="xpics">
-     <figure>${elf||'<div class="xnone">🧝</div>'}<figcaption>${elf?esc(n.elf||'Your elf'):'Make your elf at the Elf Tailor Shop'}</figcaption></figure>
+     <figure>${elf||'<div class="xnone">🧝</div>'}<figcaption>${elf?esc(n.elf||'Your elf'):'Make your elf with the My elf button'}</figcaption></figure>
      <figure>${snow||'<div class="xnone">⛄</div>'}<figcaption>${snow?esc(n.snow||'Your snowman'):'Build a snowman at the Snowman Factory'}</figcaption></figure></div>
    <ul class="xstats"><li><b>${Math.min(o,25)}</b><span>of 25 doors opened</span></li><li><b>${stories}</b><span>${stories===1?'story':'stories'} written</span></li><li><b>${carols}</b><span>of 8 carols played</span></li></ul>
    ${r.length?`<h4>Your best scores</h4><ul class="xscores">${r.map(x=>`<li><span>${esc(x.b)}</span><b>${x.v}</b><small>${esc(x.unit)}</small></li>`).join('')}</ul>`:'<p class="xnone2">Play the games around the village and your best scores will show up here.</p>'}`}

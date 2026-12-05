@@ -16,7 +16,7 @@ const T={
  place:{l:'A place',h:'Like "Florida" or "the moon"',r:['the moon','Florida','the bathtub','Paris','the grocery store','Antarctica','the zoo','Grandma\'s house','Texas','outer space','the beach','Hawaii']},
  body:{l:'A part of the body',h:'Like "nose" or "elbow"',r:['nose','elbow','belly','big toe','ear','knee','chin','bottom','eyebrow','foot','tummy','pinky finger']},
  myname:{l:'Your name',h:'Who is this letter from Santa for?',r:['Grandma','Grandpa','Mom','Dad','Uncle Bob','Aunt Sue','Buddy','Holly']},
- elfname:{l:"Your elf's name",h:'The elf you made at the Elf Tailor Shop',r:['Twinkle','Jingles','Sparkle','Pepper','Buddy','Snickerdoodle','Tinsel','Holly']},
+ elfname:{l:"Your elf's name",h:'The elf you made with the My elf button',r:['Twinkle','Jingles','Sparkle','Pepper','Buddy','Snickerdoodle','Tinsel','Holly']},
  snowname:{l:"Your snowman's name",h:'The snowman you built at the Snowman Factory',r:['Frosty','Mr. Chilly','Flurry','Snowbert','Captain Carrot','Slushy','Blizzard','Sir Shivers']},
  exclaim:{l:'Something you shout',h:'Like "Yikes" or "Holy holly"',r:['Yikes','Holy holly','Jumping jingle bells','Whoa','Oh my stars','Great gumdrops','Oopsie daisy','Wowzers','Fiddlesticks','Hooray','Sweet snowflakes','Good gravy']}
 };

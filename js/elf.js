@@ -1,4 +1,4 @@
-/* ===== Shared elf: clothing catalog + drawing. Used by the village (walking elf) and the Elf Tailor Shop. ===== */
+/* ===== Shared elf: clothing catalog + drawing. Used by the village (walking elf) and the Elf Wardrobe (My elf button). ===== */
 (()=>{
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shade=(hex,f)=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=n>>8&255,b=n&255,m=v=>Math.round(f<0?v*(1+f):v+(255-v)*f);return '#'+[m(r),m(g),m(b)].map(v=>v.toString(16).padStart(2,'0')).join('')};

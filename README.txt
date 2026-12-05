@@ -31,7 +31,7 @@ Your snowman (built on Day 12) stands on the Snowman Factory roof.
 
 Day  Building                Activity                   Notes
 ---  ----------------------  -------------------------  ----------------------------------------
- 1   Elf Tailor Shop         Snowflake Cutting          fold, cut and unfold paper snowflakes; saved ones
+ 1   Snowflake Studio        Snowflake Cutting          fold, cut and unfold paper snowflakes; saved ones
                                                         fall over the village; print
  2   Cookie Bakery           Recipe Box                 a new recipe each day (data/recipes.json)
  3   Toy Workshop            Coloring Book              tap-to-fill + brush; a new page each day; print colored or blank

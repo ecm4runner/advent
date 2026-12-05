@@ -1,4 +1,4 @@
-/* ===== Snowflake Cutting (Elf Tailor Shop, Day 1) =====
+/* ===== Snowflake Cutting (Snowflake Studio, Day 1) =====
    Cut shapes out of a folded paper wedge, then unfold it into a 6-sided snowflake.
    Saved snowflakes fall over the village (village.js draws them with NPAV.flakeSVG). */
 (()=>{
@@ -16,7 +16,7 @@ const SHAPES={
  tree:(x,y,r)=>`M${f(x)} ${f(y-r)}L${f(x+r*.55)} ${f(y-r*.15)}L${f(x+r*.3)} ${f(y-r*.15)}L${f(x+r*.75)} ${f(y+r*.6)}L${f(x-r*.75)} ${f(y+r*.6)}L${f(x-r*.3)} ${f(y-r*.15)}L${f(x-r*.55)} ${f(y-r*.15)}Z`};
 const ICON={circle:'●',triangle:'▲',diamond:'◆',heart:'♥',star:'★',tree:'🎄'};
 const SIZES={S:9,M:16,L:26};
-const shell=N.shopShell('snowflakes','Elf Tailor Shop','Snowflake Cutting','snowcut');
+const shell=N.shopShell('snowflakes','Snowflake Studio','Snowflake Cutting','snowcut');
 shell.querySelector('.sbody').innerHTML=`<div class="fkwrap">
  <section class="fkwork" id="fkwork">
   <div class="fkpaper" id="fkpaperbox">
