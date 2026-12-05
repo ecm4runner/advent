@@ -115,6 +115,8 @@ GOING LIVE / THE LIVE SITE
     https://ecm4runner.goatcounter.com . Only counts visits on the live site, not testing.
     The "visits to the village" line under the village needs this GoatCounter setting ON:
     Settings > "Allow adding visitor counts on your website".
+    Don't count your own devices: open https://ecm4runner.github.io/advent/?nocount once on each
+    device (shows a green confirmation). Undo with ?countme
   - Contact form (Parents & Teachers tab): js/contact.js sends messages to your email via
     Web3Forms. Paste your access key into ACCESS_KEY at the top of js/contact.js.
     Until then the form politely says it isn't connected yet.
