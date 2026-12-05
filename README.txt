@@ -76,6 +76,7 @@ FILES
   og-image.png             preview picture for shared links
   css/site.css             village + shared shop styles
   css/shops/*.css          one stylesheet per shop
+  js/contact.js            Parents & Teachers message form (Web3Forms)
   js/village.js            scene, countdown, doors, walking elf, shared helpers, shop loader
                            (the SHOPS list near the top = which day opens which shop)
   js/elf.js                elf drawing + saved elf (shared by several shops)
@@ -114,6 +115,9 @@ GOING LIVE / THE LIVE SITE
     https://ecm4runner.goatcounter.com . Only counts visits on the live site, not testing.
     The "visits to the village" line under the village needs this GoatCounter setting ON:
     Settings > "Allow adding visitor counts on your website".
+  - Contact form (Parents & Teachers tab): js/contact.js sends messages to your email via
+    Web3Forms. Paste your access key into ACCESS_KEY at the top of js/contact.js.
+    Until then the form politely says it isn't connected yet.
   - Link previews: og-image.png is the picture shown when the link is shared in texts,
     Facebook, etc. (the og: tags in index.html point to it).
 

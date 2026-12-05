@@ -82,3 +82,37 @@ footer small{flex-basis:100%;text-align:center;font-size:13px}
 @media(max-width:520px){.myelf span{display:none}.myelf{font-size:22px;padding:6px 12px}}
 .card.welcome h2{color:#1f7a4c}.card .small{font-size:.92em;opacity:.85}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor;box-shadow:none}
+
+.info{position:relative;z-index:4;width:min(900px,calc(100% - 24px));margin:10px auto 90px;background:#1c2233;border:1px solid #2e3a55;border-radius:18px;padding:14px clamp(14px,3vw,24px);box-sizing:border-box;color:#e7edf7}
+.itabs{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 8px;color:#6f7e9c}
+.itabs button{background:none;border:0;padding:8px 6px;font:500 16px Fredoka,sans-serif;color:#c3cde0;cursor:pointer;border-radius:8px}
+.itabs button:hover{color:#fff;text-decoration:underline}
+.itabs button[aria-selected="true"]{color:#fff;font-weight:700}
+.itabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ipanel{border-top:1px solid #34405c;margin-top:10px;padding-top:12px;font-size:16px;line-height:1.6}
+.ipanel h2{margin:0 0 8px;font:600 20px Fredoka,sans-serif;color:#fff}
+.ipanel p{margin:0 0 10px}.ipanel ul{margin:0 0 12px;padding-left:20px}.ipanel li{margin-bottom:6px}
+.ipanel b{color:#fff}
+.icontact{color:var(--gold)}
+@media(max-width:480px){.itabs span{display:none}.itabs{gap:2px 14px}}
+
+.cform{display:grid;gap:12px;margin-top:6px;max-width:560px}
+.cform label{display:block;font-weight:600;color:#fff}.cform label select,.cform label textarea,.cform label input{display:block;margin-top:5px}
+.cform .req{color:var(--gold);font-weight:400;font-size:14px}.cform .opt{color:#9aa8c4;font-weight:400;font-size:14px}
+.cform select,.cform textarea,.cform input[type=email]{font:400 16px Fredoka,sans-serif;color:#1f2a3a;background:#fff;border:2px solid #4a5a7c;border-radius:10px;padding:10px 12px;min-height:44px;box-sizing:border-box;width:100%}
+.cform textarea{resize:vertical;min-height:110px}
+.cform select:focus,.cform textarea:focus,.cform input:focus{outline:3px solid var(--gold);outline-offset:1px}
+.cnote{margin:0;padding:8px 12px;border-radius:10px;background:#2a3350;color:#f5d98a;font-size:15px}
+.cauto{margin:0;font-size:13px;color:#9aa8c4}
+.chp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cbtn{justify-self:start;min-height:48px;padding:8px 28px;border-radius:999px;border:0;background:#1f7a4c;color:#fff;font:600 17px Fredoka,sans-serif;cursor:pointer}
+.cbtn:disabled{opacity:.5;cursor:default}.cbtn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cstatus{margin:0;min-height:1.3em;font-weight:600}.cstatus.good{color:#7fe3a0}.cstatus.bad{color:#ffb3b0}
+.copen{margin:2px 0 6px}
+.cmodal{position:fixed;inset:0;z-index:30;background:rgba(4,10,24,.72);display:grid;place-items:center;padding:16px;overflow-y:auto}
+.cmodal[hidden]{display:none}
+.cbox{position:relative;width:min(560px,100%);max-height:calc(100vh - 32px);overflow-y:auto;background:#1c2233;border:1px solid #3a4766;border-radius:18px;padding:20px clamp(16px,4vw,28px) 18px;box-sizing:border-box;color:#e7edf7;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.cbox h2{margin:0 36px 10px 0;font:700 30px/1.1 'Mountains of Christmas',cursive;color:var(--gold)}
+.cbox .cform{max-width:none}
+.cx{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:#2e3a55;color:#fff;font:600 24px/1 Fredoka,sans-serif;cursor:pointer}
+.cx:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
