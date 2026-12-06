@@ -39,7 +39,7 @@ function load(day){
     h+=cellW[k]?`<div class="cell" data-k="${k}">${nums[k]?`<span class="num">${nums[k]}</span>`:''}<input data-k="${k}" maxlength="1" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Row ${r+1}, column ${c+1}" value="${esc(fill[k]||'')}"></div>`:'<div class="blk"></div>'}
   g.innerHTML=h;
   ['A','D'].forEach(d=>$(d==='A'?'xa':'xd').innerHTML=P.words.map((w,i)=>w.dir===d?`<li data-w="${i}" value="${w.n}"><button type="button" data-w="${i}"><b>${w.n}</b><span>${esc(w.clue)}</span><i>(${w.answer.length})</i></button></li>`:'').join(''));
-  $('xtitle').textContent=`December ${P.day}: ${P.title}`;$('xmsg').textContent='';revBtns();bank();
+  $('xtitle').textContent=`December ${P.day}: ${P.title}`;$('xmsg').textContent='';revBtns();bank();done(true);
   const w0=P.words.find(w=>w.dir==='A')||P.words[0];dir=w0.dir;cur=K(w0.row,w0.col);pickers();paint();
 }
 const word=()=>{const m=cellW[cur]||{};return P.words[m[dir]!=null?m[dir]:m[dir==='A'?'D':'A']]};
@@ -57,10 +57,13 @@ function bank(){if(mode==='hard'||!bankOpen)return;$('xbank').innerHTML=`<p>Word
 function revBtns(){const h=mode==='hard';$('xrl').textContent=h?`Reveal letter (${rev.l} left)`:'Reveal letter';$('xrw').textContent=h?`Reveal word (${rev.w} left)`:'Reveal word';$('xrl').disabled=h&&rev.l<=0;$('xrw').disabled=h&&rev.w<=0}
 function step(n){const cs=cells(word()).map(([r,c])=>K(r,c)),i=cs.indexOf(cur),j=i+n;if(j>=0&&j<cs.length){cur=cs[j];paint()}}
 function nextWord(n){const order=[...P.words.filter(w=>w.dir==='A'),...P.words.filter(w=>w.dir==='D')],i=order.indexOf(word()),w=order[(i+n+order.length)%order.length];dir=w.dir;const cs=cells(w).map(([r,c])=>K(r,c));cur=cs.find(k=>!fill[k])||cs[0];paint()}
-function done(){
-  const all=Object.keys(cellW);if(!all.every(k=>fill[k]))return;
+function done(quiet){
+  const g=shell.querySelector('.xgrid'),all=Object.keys(cellW);
+  if(!all.every(k=>fill[k])){if(g.classList.contains('solved')){g.classList.remove('solved');$('xmsg').textContent=''}return}
   const ok=P.words.every(right);
-  if(ok){const s=solved();if(!s.includes(P.day))ls.set('npav-xw-solved',[...s,P.day]);checkResult(0,'You solved it! Great job, smart elf! 🎉');shell.querySelector('.xgrid').classList.add('solved');pickers()}
+  if(!ok&&g.classList.contains('solved')){g.classList.remove('solved');$('xmsg').textContent=''}
+  if(quiet){if(ok){g.classList.add('solved');$('xmsg').innerHTML='<span class="xres good">✓ You solved it! Great job, smart elf! 🎉</span>'}return}
+  if(ok){if(g.classList.contains('solved'))return;const s=solved();if(!s.includes(P.day))ls.set(skey(),[...s,P.day]);checkResult(0,'You solved it! Great job, smart elf! 🎉');shell.querySelector('.xgrid').classList.add('solved');pickers()}
   else if(!$('xmsg').querySelector('.xres.bad.full'))checkResult(1,mode==='hard'?'All filled in, but something is not quite right. Press Check to see how many letters are off.':'All filled in, but something is not quite right. Press Check to see which letters!'),$('xmsg').querySelector('.xres').classList.add('full');
 }
 $('xgrid').addEventListener('focusin',e=>{const k=e.target.dataset.k;if(!k)return;if(k!==cur){cur=k;paint(false)}e.target.select()});
