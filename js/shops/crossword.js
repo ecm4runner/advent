@@ -60,8 +60,8 @@ function nextWord(n){const order=[...P.words.filter(w=>w.dir==='A'),...P.words.f
 function done(){
   const all=Object.keys(cellW);if(!all.every(k=>fill[k]))return;
   const ok=P.words.every(right);
-  if(ok){const s=solved();if(!s.includes(P.day))ls.set('npav-xw-solved',[...s,P.day]);$('xmsg').innerHTML='<span class="win">You solved it! Great job, smart elf!</span>';shell.querySelector('.xgrid').classList.add('solved');pickers()}
-  else $('xmsg').textContent='All filled in, but something is not quite right. Try Check!';
+  if(ok){const s=solved();if(!s.includes(P.day))ls.set('npav-xw-solved',[...s,P.day]);checkResult(0,'You solved it! Great job, smart elf! 🎉');shell.querySelector('.xgrid').classList.add('solved');pickers()}
+  else if(!$('xmsg').querySelector('.xres.bad.full'))checkResult(1,mode==='hard'?'All filled in, but something is not quite right. Press Check to see how many letters are off.':'All filled in, but something is not quite right. Press Check to see which letters!'),$('xmsg').querySelector('.xres').classList.add('full');
 }
 $('xgrid').addEventListener('focusin',e=>{const k=e.target.dataset.k;if(!k)return;if(k!==cur){cur=k;paint(false)}e.target.select()});
 $('xgrid').addEventListener('mousedown',e=>{const el=e.target.closest('.cell');if(!el)return;const k=el.dataset.k;if(k===cur){const m=cellW[k];if(m.A!=null&&m.D!=null){dir=dir==='A'?'D':'A';paint()}}});
@@ -76,8 +76,15 @@ $('xgrid').addEventListener('keydown',e=>{const k=e.target.dataset.k;if(!k)retur
 shell.querySelector('.xclues').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;const w=P.words[+b.dataset.w];dir=w.dir;const cs=cells(w).map(([r,c])=>K(r,c));cur=cs.find(k=>!fill[k])||cs[0];paint()});
 $('xpick').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b)load(+b.dataset.d)});
 $('xprevw').addEventListener('click',()=>nextWord(-1));$('xnextw').addEventListener('click',()=>nextWord(1));
-$('xcheck').addEventListener('click',()=>{bad=new Set();P.words.forEach(w=>cells(w).forEach(([r,c],i)=>{const k=K(r,c);if(fill[k]&&fill[k]!==w.answer[i])bad.add(k)}));if(mode==='hard'){const n=bad.size;bad=new Set();$('xmsg').textContent=n?`${n} letter${n>1?'s are':' is'} not right yet. Hard mode won't say which!`:'Everything you have filled in so far is correct!';return paint()}
-  $('xmsg').textContent=bad.size?`${bad.size} letter${bad.size>1?'s are':' is'} not right yet (marked in red).`:'Everything you have filled in so far is correct!';paint()});
+function checkResult(n,txt){ /* make the Check result impossible to miss: colored banner + grid shake (wrong) or glow (all right) */
+  const m=$('xmsg'),g=shell.querySelector('.xgrid');const cls=n<0?'info':n?'bad':'good',ic=n<0?'✏️':n?'✗':'✓';m.innerHTML=`<span class="xres ${cls}">${ic} ${txt}</span>`;
+  g.classList.remove('xshake','xglow');void g.offsetWidth;if(n>=0)g.classList.add(n?'xshake':'xglow');setTimeout(()=>g.classList.remove('xshake','xglow'),900);
+  const r=m.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight)m.scrollIntoView({block:'center',behavior:'smooth'})}
+$('xcheck').addEventListener('click',()=>{bad=new Set();P.words.forEach(w=>cells(w).forEach(([r,c],i)=>{const k=K(r,c);if(fill[k]&&fill[k]!==w.answer[i])bad.add(k)}));
+  const filled=Object.values(fill).filter(Boolean).length;
+  if(!filled){checkResult(-1,'Nothing to check yet. Start filling in some letters!');return paint()}
+  if(mode==='hard'){const n=bad.size;bad=new Set();checkResult(n,n?`${n} letter${n>1?'s are':' is'} not right yet. Hard mode won't say which!`:'Everything you have filled in so far is correct!');return paint()}
+  checkResult(bad.size,bad.size?`${bad.size} letter${bad.size>1?'s are':' is'} not right yet (marked in red).`:'Everything you have filled in so far is correct!');paint()});
 const ansAt=k=>{const [r,c]=k.split(',').map(Number),m=cellW[k],w=P.words[m.A!=null?m.A:m.D];return w.answer[w.dir==='A'?c-w.col:r-w.row]};
 const reveal=list=>{list.forEach(([r,c])=>setCell(K(r,c),ansAt(K(r,c))));paint();done()};
 $('xrl').addEventListener('click',()=>{const [r,c]=cur.split(',').map(Number);if(mode==='hard'){if(rev.l<=0)return;if(fill[cur]===ansAt(cur)){$('xmsg').textContent='That letter is already right!';return}rev.l--;ls.set(rkey(P.day),rev);revBtns()}reveal([[r,c]])});

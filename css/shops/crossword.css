@@ -49,3 +49,12 @@
 .xbank ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
 .xbank li{font-weight:600;letter-spacing:.06em;color:#1d2d48}
 .xbank li.done{text-decoration:line-through;color:#2f9e5a}
+.xres{display:inline-block;padding:8px 16px;border-radius:12px;font-size:17px;font-weight:700;animation:xpop .35s ease-out}
+.xres.bad{background:#fde3e1;color:#a5221d;border:2px solid #e05a52}
+.xres.good{background:#e1f6e8;color:#1f6a43;border:2px solid #4cb874}
+@keyframes xpop{0%{transform:scale(.85);opacity:0}100%{transform:scale(1);opacity:1}}
+.xgrid.xshake{animation:xshake .5s}
+@keyframes xshake{15%,55%{transform:translateX(-7px)}35%,75%{transform:translateX(7px)}}
+.xgrid.xglow{box-shadow:0 0 0 5px #4cb874,0 0 24px rgba(76,184,116,.7);transition:box-shadow .2s}
+@media(prefers-reduced-motion:reduce){.xres,.xgrid.xshake{animation:none}}
+.xres.info{background:#eef3fb;color:#2a4a78;border:2px solid #a9bfdf}
