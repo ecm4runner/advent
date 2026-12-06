@@ -105,7 +105,7 @@ GOING LIVE / THE LIVE SITE
   To update: in the repo, Add file > Upload files, drop in the changed files (same names, same
   folders), Commit. The site updates in a minute or two.
   VERSION number: index.html has NPAV_V="..." near the top. When it changes, every browser
-  fetches the new css/js right away instead of using an old saved copy. Claude bumps it in each
+  fetches the new css/js right away instead of using an old saved copy. It gets bumped in each
   update; if you edit files yourself, change it to anything new (e.g. 20261205a).
 
   - Builder preview footer: removes itself automatically on github.io, so the same index.html
