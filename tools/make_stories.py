@@ -1,0 +1,27 @@
+# Builds data/stories.json. Blanks are word types; text uses {n} for blank n, {a:n} for "a/an" + blank n.
+import json,re
+TYPES={'noun','pnoun','verb','ingverb','adj','sound','number','animal','color','food','name','place','body','exclaim','elfname','snowname','myname'}
+S=[
+(19,"Santa's Sleigh Surprise",['adj','animal','number','pnoun','sound','color','body','food','verb','exclaim'],
+"On the night before Christmas, Santa discovered that all of his reindeer had the sniffles! \"{9}!\" he shouted. \"Who will pull my sleigh?\" Just then, {a:1} came trotting out of the barn, looking very {0}. \"I can do it!\" it said. Mrs. Claus tied {2} jingle bells around its {6}, and the elves loaded the sleigh with {3}. Santa called out \"{4}!\" and up they flew into the {5} sky. All night long they zoomed from rooftop to rooftop. By morning, the {1} was so tired it could only {8} and nibble on {7}. Santa gave it a shiny medal that said BEST SLEIGH-PULLER EVER."),
+(20,"The Great Cookie Contest",['name','food','adj','number','pnoun','ingverb','color','sound','place','adj'],
+"Every year the elves hold the Great Cookie Contest. This year, an elf named {0} decided to bake a cookie made out of {1}. What a {2} idea! The recipe needed {3} cups of sugar, a pinch of {4}, and a whole lot of {5}. When the cookie came out of the oven, it was bright {6} and as big as a sled. The judges took one bite and said \"{7}!\" Then the cookie rolled right out the door and all the way to {8}. Everyone chased it, but nobody could catch it. {0} still won first prize for the most {9} cookie in North Pole history."),
+(21,"Snow Day at the North Pole",['number','pnoun','adj','animal','sound','body','food','ingverb','color','exclaim'],
+"One morning it snowed {0} feet at the North Pole! The elves grabbed their {1} and ran outside. They built a {2} snowman with a carrot nose and buttons made of {6}. Then {a:3} slid down the big hill on its {5} and yelled \"{4}!\" Soon everyone was {7} in the snow. Santa stepped outside to see what all the noise was, and a snowball hit him right on the {5}. \"{9}!\" said Santa, laughing so hard his belly shook. The snow was so deep that it turned {8} in the sunset, and everyone drank hot cocoa until bedtime."),
+(22,"The Reindeer Games",['adj','name','number','verb','pnoun','animal','sound','food','body','adj'],
+"Today was the day of the Reindeer Games! Dasher, Dancer, and a {0} young reindeer named {1} lined up at the starting line. The first event was a race around the barn {2} times. The second event was to {3} while balancing {4} on your antlers. {1} was winning until {a:5} wandered onto the track and shouted \"{6}!\" Everybody stopped to stare. The last event was a contest to see who could eat the most {7}. {1} ate so much that its {8} started to glow, just like Rudolph's nose. Santa handed {1} a {9} trophy, and everyone agreed it was the best Reindeer Games ever."),
+(23,"The Wrapping Paper Mix-Up",['pnoun','color','adj','name','animal','number','sound','place','verb','exclaim'],
+"The elves were wrapping presents as fast as they could. But somebody had mixed up the wrapping paper with a roll of {0}! Soon every present was wrapped in {1}, {2} paper covered with tiny pictures of {0}. Head Elf {3} said, \"We need a new plan!\" So the elves wrapped the rest of the toys in old socks, paper napkins, and one sleepy {4}. They used {5} rolls of tape, and the tape went \"{6}!\" every time they pulled it. When Santa saw the presents, he chuckled and said, \"The children in {7} are going to love these!\" Then all the elves began to {8}. \"{9}!\" said Santa. \"Back to work, everyone!\""),
+(24,"The Christmas Eve Countdown",['adj','number','food','pnoun','animal','sound','body','ingverb','place','adj'],
+"It was Christmas Eve, and Santa was getting ready for his big night. He put on his {0} red suit and polished his boots {1} times. Mrs. Claus packed him a snack of {2} for the long trip. The elves loaded the last of the {3} into the sleigh, and a little {4} hopped in too, just for fun. At exactly midnight, the reindeer pawed the snow and Santa called out \"{5}!\" The sleigh shot into the sky so fast that Santa's hat flew right off his {6}. Far below, children everywhere were {7} in their beds. First stop: {8}! It was going to be a {9} night."),
+(25,"A Letter from Santa",['myname','adj','pnoun','food','animal','number','sound','color','verb','snowname','adj','elfname'],
+"Dear {0}, Merry Christmas from the North Pole! Thank you for being so {1} this year. I hope you like the {2} I left under your tree. And thank you for the {3} you left out for me. It was delicious, and my reindeer loved it too! Last night was very busy. I visited {5} houses, and at one of them {a:4} tried to climb into my sleigh. Your elf, {11}, has been a big help in my workshop, and {11} says hello! When I flew over the village, I waved to your snowman, {9}. {9} waved right back and shouted \"{6}!\" This year the elves painted my sleigh {7}, so keep an eye out for it in the sky. Until next year, remember to {8} every day and stay {10}! Love, Santa"),
+]
+out=[]
+for d,t,b,txt in S:
+    assert all(x in TYPES for x in b),t
+    used={int(m) for m in re.findall(r'\{(?:a:)?(\d+)\}',txt)}
+    assert used==set(range(len(b))),(t,used)
+    out.append({'day':d,'title':t,'blanks':b,'text':txt})
+json.dump(out,open('data/stories.json','w'),indent=1,ensure_ascii=False)
+print(len(out),'stories')
