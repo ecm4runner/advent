@@ -105,7 +105,7 @@ GOING LIVE / THE LIVE SITE
   To update: in the repo, Add file > Upload files, drop in the changed files (same names, same
   folders), Commit. The site updates in a minute or two.
   VERSION number: index.html has NPAV_V="..." near the top. When it changes, every browser
-  fetches the new css/js right away instead of using an old saved copy. It gets bumped in each
+  fetches the new css/js right away instead of using an old saved copy. Claude bumps it in each
   update; if you edit files yourself, change it to anything new (e.g. 20261205a).
 
   - Builder preview footer: removes itself automatically on github.io, so the same index.html
@@ -120,6 +120,12 @@ GOING LIVE / THE LIVE SITE
   - Contact form (Parents & Teachers tab): js/contact.js sends messages to your email via
     Web3Forms. Paste your access key into ACCESS_KEY at the top of js/contact.js.
     Until then the form politely says it isn't connected yet.
+  - Returning visitors: each browser privately keeps a list of the days it visited (localStorage
+    key npav-days). On the first visit of a new day it sends GoatCounter an event named
+    return-visit-2, return-visit-3 ... return-visit-10plus = how many DIFFERENT days that device
+    has visited (not the December date). Its normal visit is still counted as usual. Find them in the dashboard's Pages
+    list. The public counter line under the village reads only the /advent page, so these events
+    don't add to it.
   - Link previews: og-image.png is the picture shown when the link is shared in texts,
     Facebook, etc. (the og: tags in index.html point to it).
 
