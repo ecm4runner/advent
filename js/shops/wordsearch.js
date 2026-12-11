@@ -41,7 +41,8 @@ function generate(words,cfg,seed0){
 }
 const unlocked=()=>ALL.filter(p=>p.day<=Math.min(dayOf(now()),25));
 const solvedList=()=>ls.get(`npav-ws-${mode}-solved`,[]);
-function pick(){const s=solvedList();$('wpick').innerHTML=unlocked().map(p=>`<button type="button" class="xchip${DAY&&p.day===DAY.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${s.includes(p.day)?' <b class="ok" aria-label="solved">✓</b>':''}</button>`).join('')}
+const marks=(e,h)=>(e||h)?` <span class="marks">${e?`<b class="ok" title="Easy" aria-label="Easy: ${e}">✓E${e===true?'':' '+e}</b>`:''}${h?`<b class="ok hard" title="Hard" aria-label="Hard: ${h}">✓H${h===true?'':' '+h}</b>`:''}</span>`:'';
+function pick(){const se=ls.get('npav-ws-easy-solved',[])||[],sh=ls.get('npav-ws-hard-solved',[])||[];$('wpick').innerHTML=unlocked().map(p=>`<button type="button" class="xchip${DAY&&p.day===DAY.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${marks(se.includes(p.day),sh.includes(p.day))}</button>`).join('')}
 function load(day){
   DAY=ALL.find(p=>p.day===day);const words=DAY[mode].map(w=>w.toUpperCase());
   G=generate(words,CFG[mode],day*(mode==='hard'?31:17));G.words=words.filter(w=>G.place[w]);

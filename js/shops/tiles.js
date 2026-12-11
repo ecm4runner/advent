@@ -35,7 +35,7 @@ let size=ls.get('npav-tiles-size',3),day=FIRST,T=null,img='',nums=size===3,timer
 const unlocked=()=>{const d=Math.min(dayOf(now()),LAST);const out=[];for(let i=FIRST;i<=d;i++)out.push(i);return out};
 const bkey=()=>`npav-tiles-best-${size}-${day}`;
 const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
-function pick(){$('tpick').innerHTML=unlocked().map(d=>`<button type="button" class="xchip${d===day?' on':''}" data-d="${d}"><span>Dec ${d}</span>${esc(N.buildingName(d-1))}${ls.get(`npav-tiles-best-3-${d}`,null)||ls.get(`npav-tiles-best-4-${d}`,null)?' <b class="ok" aria-label="solved">✓</b>':''}</button>`).join('')}
+function pick(){$('tpick').innerHTML=unlocked().map(d=>`<button type="button" class="xchip${d===day?' on':''}" data-d="${d}"><span>Dec ${d}</span>${esc(N.buildingName(d-1))}${(()=>{const e=ls.get(`npav-tiles-best-3-${d}`,null),h=ls.get(`npav-tiles-best-4-${d}`,null);return e||h?` <span class="marks">${e?'<b class="ok" title="Solved on Easy 3×3" aria-label="solved on Easy">✓E</b>':''}${h?'<b class="ok hard" title="Solved on Hard 4×4" aria-label="solved on Hard">✓H</b>':''}</span>`:''})()}</button>`).join('')}
 function shuffle(){
   const n=size,cells=[...Array(n*n).keys()];let blank=n*n-1,prev=-1;
   const moves=n===3?160:360;
@@ -67,7 +67,11 @@ function load(d){day=d;img='data:image/svg+xml;charset=utf-8,'+encodeURIComponen
   shell.querySelectorAll('[data-tm]').forEach(b=>b.classList.toggle('on',+b.dataset.tm===size));
   $('tmode').textContent=size===3?'Easy: 8 tiles.':'Hard: 15 tiles. Numbers start hidden.';
   $('tnums').textContent=nums?'Hide numbers':'Show numbers';$('tnums').setAttribute('aria-pressed',nums);
-  $('tboard').innerHTML='';$('tboard').style.setProperty('--img',`url("${img}")`);pick();shuffle()}
+  $('tboard').innerHTML='';$('tboard').style.setProperty('--img',`url("${img}")`);pick();
+  const b=ls.get(bkey(),null); /* already solved at this size: show the finished picture until they choose New shuffle */
+  if(b){const n=size;T={cells:[...Array(n*n).keys()],blank:n*n-1,moves:b.moves,start:1,end:1+b.time*1000,done:true};clearInterval(timer);render();stats();
+    $('tmsg').innerHTML=`<span class="win">Solved! Your best is ${b.moves} move${b.moves===1?'':'s'}. Press New shuffle to play again.</span>`;return}
+  shuffle()}
 $('tboard').addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;slide(T.cells.indexOf(+t.dataset.v))});
 addEventListener('keydown',e=>{if(!shell.classList.contains('on')||!T||T.done)return;const n=size,b=T.blank,m={ArrowUp:b+n,ArrowDown:b-n,ArrowLeft:b+1,ArrowRight:b-1}[e.key];
   if(m==null)return;if((e.key==='ArrowLeft'&&b%n===n-1)||(e.key==='ArrowRight'&&b%n===0)||m<0||m>=n*n)return;e.preventDefault();slide(m)});

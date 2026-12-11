@@ -21,7 +21,8 @@ shell.querySelector('.sbody').innerHTML=`<div class="gwrap">
 let ALL=[],DAY=null,mode=ls.get('npav-wg-mode','easy'),G=null;
 const unlocked=()=>ALL.filter(p=>p.day<=Math.min(dayOf(now()),25));
 const bkey=d=>`npav-wg-${mode}-${d}`;
-function pick(){$('gpick').innerHTML=unlocked().map(p=>{const b=ls.get(bkey(p.day),null);return `<button type="button" class="xchip${DAY&&p.day===DAY.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${b!=null?` <b class="ok">${b}/5</b>`:''}</button>`}).join('')}
+const marks=(e,h)=>(e||h)?` <span class="marks">${e?`<b class="ok" title="Easy" aria-label="Easy: ${e}">✓E${e===true?'':' '+e}</b>`:''}${h?`<b class="ok hard" title="Hard" aria-label="Hard: ${h}">✓H${h===true?'':' '+h}</b>`:''}</span>`:'';
+function pick(){$('gpick').innerHTML=unlocked().map(p=>{const e=ls.get(`npav-wg-easy-${p.day}`,null),h=ls.get(`npav-wg-hard-${p.day}`,null);return `<button type="button" class="xchip${DAY&&p.day===DAY.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${marks(e!=null&&e+'/5',h!=null&&h+'/5')}</button>`}).join('')}
 function load(day){DAY=ALL.find(p=>p.day===day);shell.querySelectorAll('[data-gm]').forEach(b=>b.classList.toggle('on',b.dataset.gm===mode));
   $('gmode').textContent=mode==='hard'?'Hard: long phrases, 5 wrong guesses, no hints.':'Easy: 7 wrong guesses and a hint for each word.';
   G={i:0,saved:0,words:DAY[mode]};pick();nextWord()}

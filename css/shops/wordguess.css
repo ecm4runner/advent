@@ -41,3 +41,4 @@
 .gsum h3{font:700 34px/1.1 'Mountains of Christmas',cursive;color:#a8322e;margin:0 0 6px}
 .gsum p{margin:0 0 12px;font-size:17px}
 @media(max-width:700px){.gstage{width:min(220px,60%)}.gkeys button{height:44px;font-size:16px}}
+.xchip .marks{display:inline-flex;gap:4px;margin-left:4px;vertical-align:middle}.xchip .marks b{font-size:12px;padding:1px 5px;border-radius:999px;background:#e1f6e8;color:#1f6a43;white-space:nowrap}.xchip .marks b.hard{background:#fde9c8;color:#8a4b00}.xchip.on .marks b{background:rgba(255,255,255,.2);color:#fff}

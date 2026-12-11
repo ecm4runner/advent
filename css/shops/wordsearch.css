@@ -38,3 +38,4 @@
 .xbtns .tb:disabled{opacity:.45;cursor:default}
 @media(max-width:600px){.wleft h3{font-size:28px}.wboard{padding:4px}.wmarks{inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}.wlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.wc.hint{animation:none;background:#f5c451}}
+.xchip .marks{display:inline-flex;gap:4px;margin-left:4px;vertical-align:middle}.xchip .marks b{font-size:12px;padding:1px 5px;border-radius:999px;background:#e1f6e8;color:#1f6a43;white-space:nowrap}.xchip .marks b.hard{background:#fde9c8;color:#8a4b00}.xchip.on .marks b{background:rgba(255,255,255,.2);color:#fff}

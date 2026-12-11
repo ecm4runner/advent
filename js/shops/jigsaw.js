@@ -42,8 +42,9 @@ const unlocked=()=>{const d=Math.min(dayOf(now()),LAST),o=[];for(let i=FIRST;i<=
 const bkey=()=>`npav-jig-${mode}-${day}`;
 const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
 function layout(){const wide=shell.querySelector('.jwrap').clientWidth>=820;return wide?{W:1360,H:740,bx:280,by:40}:{W:860,H:1300,bx:30,by:30}}
-function pick(){$('jpick').innerHTML=unlocked().map(d=>`<button type="button" class="xchip${d===day?' on':''}" data-d="${d}"><span>Dec ${d}</span>${esc(TITLES[(d-FIRST)%TITLES.length])}${ls.get(`npav-jig-easy-${d}`,null)||ls.get(`npav-jig-hard-${d}`,null)?' <b class="ok" aria-label="solved">✓</b>':''}</button>`).join('')}
-function build(){
+const marks=(e,h)=>(e||h)?` <span class="marks">${e?`<b class="ok" title="Easy" aria-label="Easy: ${e}">✓E${e===true?'':' '+e}</b>`:''}${h?`<b class="ok hard" title="Hard" aria-label="Hard: ${h}">✓H${h===true?'':' '+h}</b>`:''}</span>`:'';
+function pick(){$('jpick').innerHTML=unlocked().map(d=>`<button type="button" class="xchip${d===day?' on':''}" data-d="${d}"><span>Dec ${d}</span>${esc(TITLES[(d-FIRST)%TITLES.length])}${marks(!!ls.get(`npav-jig-easy-${d}`,null),!!ls.get(`npav-jig-hard-${d}`,null))}</button>`).join('')}
+function build(fresh){
   const [C,Rw]=MODES[mode],pw=PW/C,ph=PH/Rw,R=rng(day*31+(mode==='hard'?7:0)),L=layout();
   const hE=[...Array(Rw)].map(()=>[...Array(C)].map(()=>R()<.5?1:-1)),vE=[...Array(Rw)].map(()=>[...Array(C)].map(()=>R()<.5?1:-1));
   const pieces=[];
@@ -52,15 +53,17 @@ function build(){
     const d=`M0 0${edge(0,0,pw,0,top)}${edge(pw,0,pw,ph,right)}${edge(pw,ph,0,ph,bottom)}${edge(0,ph,0,0,left)}Z`;
     pieces.push({i:pieces.length,r,c,d,tx:L.bx+c*pw,ty:L.by+r*ph,x:0,y:0,done:false});
   }
-  P={pieces,pw,ph,L,start:0,end:0,placed:0};scatter(true);
+  P={pieces,pw,ph,L,start:0,end:0,placed:0};
+  const best=fresh?null:ls.get(bkey(),null); /* already solved in this mode: show the finished picture until they scatter it */
+  if(best!=null){pieces.forEach(p=>{p.x=p.tx;p.y=p.ty;p.done=true});P.placed=pieces.length;P.start=1;P.end=1+best*1000}else scatter(true);
   const t=$('jtable');t.style.aspectRatio=`${L.W}/${L.H}`;
   t.innerHTML=`<svg id="jsvg" viewBox="0 0 ${L.W} ${L.H}" aria-label="Jigsaw table"><defs><g id="jpic">${scene(day)}</g>${pieces.map(p=>`<clipPath id="jc${p.i}"><path d="${p.d}"/></clipPath>`).join('')}</defs>
   <rect x="${L.bx-10}" y="${L.by-10}" width="${PW+20}" height="${PH+20}" rx="14" fill="#5a3a24"/><rect x="${L.bx}" y="${L.by}" width="${PW}" height="${PH}" fill="#efe3cf"/>
   <g id="jghostpic" opacity="0" transform="translate(${L.bx} ${L.by})"><use href="#jpic"/></g>
   <g fill="none" stroke="rgba(90,58,36,.18)" stroke-width="2" transform="translate(${L.bx} ${L.by})">${pieces.map(p=>`<path d="${p.d}" transform="translate(${p.c*pw} ${p.r*ph})"/>`).join('')}</g>
-  <g id="jpieces">${pieces.map(p=>`<g class="jp" data-i="${p.i}" transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})"><g clip-path="url(#jc${p.i})"><use href="#jpic" transform="translate(${-p.c*pw} ${-p.r*ph})"/></g><path d="${p.d}" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2.5"/><path d="${p.d}" fill="none" stroke="rgba(40,20,10,.45)" stroke-width="1.2"/></g>`).join('')}</g></svg>`;
+  <g id="jpieces">${pieces.map(p=>`<g class="jp${p.done?' done':''}" data-i="${p.i}" transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})"><g clip-path="url(#jc${p.i})"><use href="#jpic" transform="translate(${-p.c*pw} ${-p.r*ph})"/></g><path d="${p.d}" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2.5"/><path d="${p.d}" fill="none" stroke="rgba(40,20,10,.45)" stroke-width="1.2"/></g>`).join('')}</g></svg>`;
   $('jghostpic').setAttribute('opacity',ghost?.28:0);
-  clearInterval(timer);timer=setInterval(stat,1000);stat();$('jmsg').textContent='';
+  clearInterval(timer);if(best==null)timer=setInterval(stat,1000);stat();$('jmsg').innerHTML=best!=null?`<span class="win">Solved! Your best time is ${fmt(best)}. Press Scatter pieces to play again.</span>`:'';
 }
 function scatter(initial){
   const {L,pw,ph}=P,R=Math.random;
@@ -81,7 +84,7 @@ const drop=()=>{if(!drag)return;const {p,g}=drag;drag=null;g.classList.remove('l
     if(P.placed===P.pieces.length){P.end=Date.now();const t=Math.floor((P.end-P.start)/1000),b=ls.get(bkey(),null),nb=!b||t<b;if(nb)ls.set(bkey(),t);pick();stat();$('jmsg').innerHTML=`<span class="win">${nb?'New best time! ':''}Puzzle complete in ${fmt(t)}! Beautiful work, elf!</span>`}}};
 $('jtable').addEventListener('pointerup',drop);$('jtable').addEventListener('pointercancel',drop);
 $('jghost').addEventListener('click',e=>{ghost=!ghost;e.currentTarget.setAttribute('aria-pressed',ghost);e.currentTarget.textContent=ghost?'Hide picture on board':'Show picture on board';$('jghostpic').setAttribute('opacity',ghost?.28:0)});
-$('jscatter').addEventListener('click',()=>scatter(false));
+$('jscatter').addEventListener('click',()=>{if(P&&P.placed===P.pieces.length)build(true);else scatter(false)});
 $('jpick').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b)load(+b.dataset.d)});
 shell.querySelectorAll('[data-jm]').forEach(b=>b.addEventListener('click',()=>{if(mode===b.dataset.jm)return;mode=b.dataset.jm;ls.set('npav-jig-mode',mode);load(day)}));
 let lw=0;addEventListener('resize',()=>{if(!shell.classList.contains('on')||!P)return;const w=shell.querySelector('.jwrap').clientWidth>=820;if(w!==lw){lw=w;if(!P.placed)build()}});

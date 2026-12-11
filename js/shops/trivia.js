@@ -11,7 +11,8 @@ let ALL=[],DAY=null,mode=ls.get('npav-q-mode','easy'),Q=null;
 const unlocked=()=>ALL.filter(p=>p.day<=Math.min(dayOf(now()),25));
 const bkey=d=>`npav-q-${mode}-${d}`;
 function rng(seed){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
-function pick(){$('qpick').innerHTML=unlocked().map(p=>{const b=ls.get(bkey(p.day),null);return `<button type="button" class="xchip${DAY&&p.day===DAY.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${b!=null?` <b class="ok">${b}/10</b>`:''}</button>`}).join('')}
+const marks=(e,h)=>(e||h)?` <span class="marks">${e?`<b class="ok" title="Easy" aria-label="Easy: ${e}">✓E${e===true?'':' '+e}</b>`:''}${h?`<b class="ok hard" title="Hard" aria-label="Hard: ${h}">✓H${h===true?'':' '+h}</b>`:''}</span>`:'';
+function pick(){$('qpick').innerHTML=unlocked().map(p=>{const e=ls.get(`npav-q-easy-${p.day}`,null),h=ls.get(`npav-q-hard-${p.day}`,null);return `<button type="button" class="xchip${DAY&&p.day===DAY.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${marks(e!=null&&e+'/10',h!=null&&h+'/10')}</button>`}).join('')}
 function load(day){
   DAY=ALL.find(p=>p.day===day);
   shell.querySelectorAll('[data-qm]').forEach(b=>b.classList.toggle('on',b.dataset.qm===mode));

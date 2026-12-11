@@ -24,10 +24,12 @@ const cells=w=>[...w.answer].map((_,i)=>w.dir==='A'?[w.row,w.col+i]:[w.row+i,w.c
 const unlocked=()=>ALL.filter(p=>p.day<=Math.min(dayOf(now()),25));
 const solved=()=>ls.get(skey(),[]);
 function pickers(){
-  const s=solved();
-  $('xpick').innerHTML=unlocked().map(p=>`<button type="button" class="xchip${P&&p.day===P.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${s.includes(p.day)?' <b class="ok" aria-label="solved">✓</b>':''}</button>`).join('');
+  const se=ls.get('npav-xw-solved',[])||[],sh=ls.get('npav-xwh-solved',[])||[];
+  const marks=d=>(se.includes(d)||sh.includes(d))?` <span class="marks">${se.includes(d)?'<b class="ok" title="Solved on Easy" aria-label="solved on Easy">✓E</b>':''}${sh.includes(d)?'<b class="ok hard" title="Solved on Hard" aria-label="solved on Hard">✓H</b>':''}</span>`:'';
+  $('xpick').innerHTML=unlocked().map(p=>`<button type="button" class="xchip${P&&p.day===P.day?' on':''}" data-d="${p.day}"><span>Dec ${p.day}</span>${esc(p.title)}${marks(p.day)}</button>`).join('');
 }
 function load(day){
+  if(bankOpen){bankOpen=false;const bb=$('xbankbtn');bb.textContent='Show word list';bb.setAttribute('aria-expanded','false')}
   DAY=ALL.find(p=>p.day===day);P=Object.assign({day:DAY.day,title:DAY.title},DAY[mode]);fill=ls.get(fkey(day),{});bad=new Set();cellW={};rev=ls.get(rkey(day),{l:3,w:1});
   shell.querySelectorAll('[data-xm]').forEach(b=>b.classList.toggle('on',b.dataset.xm===mode));
   $('xmode').textContent=mode==='hard'?`Hard: ${P.words.length} words, trickier clues, 3 letter reveals and 1 word reveal per puzzle.`:'Easy: friendly clues. Stuck? Open the word list.';

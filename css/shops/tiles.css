@@ -39,3 +39,4 @@
 .tside .note{margin:0;font-size:14px;color:#3a5a5a}
 @media(max-width:700px){.tside{flex-direction:row;align-items:flex-start;gap:12px}.tthumb{width:120px;flex:none}.tleft h3{font-size:28px}}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}}
+.xchip .marks{display:inline-flex;gap:4px;margin-left:4px;vertical-align:middle}.xchip .marks b{font-size:12px;padding:1px 5px;border-radius:999px;background:#e1f6e8;color:#1f6a43}.xchip .marks b.hard{background:#fde9c8;color:#8a4b00}.xchip.on .marks b{background:rgba(255,255,255,.2);color:#fff}
